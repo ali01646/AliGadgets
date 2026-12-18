@@ -6,7 +6,6 @@
     "apps/*"
   ],
   "scripts": {
-    "postinstall": "npm run prisma:generate -w @aligadgets/api",
     "dev": "concurrently -n api,web -c blue,green \"npm run start:dev -w @aligadgets/api\" \"npm run dev -w @aligadgets/web\"",
     "dev:api": "npm run start:dev -w @aligadgets/api",
     "dev:web": "npm run dev -w @aligadgets/web",

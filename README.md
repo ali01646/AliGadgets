@@ -59,10 +59,11 @@ A fresh seed creates 10 categories, 16 brands, 34 products, and the root Super A
 
 ## Run locally
 
-Install dependencies once (this also runs `prisma generate`):
+Install dependencies once (Prisma Client is generated automatically by the API build / `npm run dev:api`):
 
 ```bash
 npm install
+npm run prisma:generate -w @aligadgets/api   # optional: generate Prisma Client without building
 ```
 
 Start PostgreSQL, apply migrations and seed if you have not already, then run both apps:
