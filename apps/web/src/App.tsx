@@ -1404,6 +1404,7 @@ export default function App({
       </main>
 
       <SiteFooter
+        theme={theme}
         categories={liveCategories}
         brands={liveBrands}
         onOpenAdmin={openAdminWorkspace}

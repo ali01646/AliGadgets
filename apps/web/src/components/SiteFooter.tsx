@@ -21,6 +21,7 @@ import {
 import { AliGadgetsLogo } from './AliGadgetsLogo';
 
 interface SiteFooterProps {
+  theme: 'light' | 'dark';
   categories: CategoryNode[];
   brands: BrandDirectoryEntry[];
   onOpenAdmin?: () => void;
@@ -36,6 +37,7 @@ interface SiteFooterProps {
 }
 
 export const SiteFooter: React.FC<SiteFooterProps> = ({
+  theme,
   categories,
   brands,
   onOpenAdmin,
@@ -64,20 +66,20 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
   const topFooterBrands = brands.slice(0, 12).map((b) => b.name);
 
   return (
-    <footer className="bg-[#111318] dark:bg-[#07090C] text-[#9CA3AF] border-t border-[#1F242E] dark:border-white/10 transition-colors duration-200">
+    <footer className="bg-[#F4F3EF] dark:bg-[#07090C] text-[#4B5563] dark:text-[#9CA3AF] border-t border-[#E5E7EB] dark:border-white/10 transition-colors duration-200">
       <div className="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-6 lg:pt-14 lg:pb-7">
         {/* Top Row: Brand Identity + Social Links & Drop Alerts + Mobile App Badges */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 pb-10 border-b border-white/10">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 pb-10 border-b border-[#E5E7EB] dark:border-white/10">
           <div className="lg:col-span-6 flex flex-col justify-between space-y-5">
             <div className="space-y-4">
-              <AliGadgetsLogo variant="light" />
-              <p className="text-xs sm:text-sm text-[#B4BAC6] leading-relaxed max-w-lg">
+              <AliGadgetsLogo variant={theme === 'dark' ? 'light' : 'dark'} />
+              <p className="text-xs sm:text-sm text-[#4B5563] dark:text-[#B4BAC6] leading-relaxed max-w-lg">
                 Authorized flagship smartphones, Apple Silicon MacBooks, 42-point verified AliGadgets ReNew pre-owned devices, and priority repair care across Dhaka, Cumilla, and Rajshahi.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 text-xs">
                 <div>
                   <div className="text-[#6B7280] mb-0.5">Customer Hotline</div>
-                  <div className="inline-flex items-center gap-1.5 font-mono font-semibold text-white">
+                  <div className="inline-flex items-center gap-1.5 font-mono font-semibold text-[#111318] dark:text-white">
                     <Phone className="w-3.5 h-3.5 text-[#F26522]" />
                     <span>16789</span>
                   </div>
@@ -85,7 +87,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                 </div>
                 <div>
                   <div className="text-[#6B7280] mb-0.5">Support &amp; B2B Desk</div>
-                  <div className="inline-flex items-center gap-1.5 font-medium text-white truncate">
+                  <div className="inline-flex items-center gap-1.5 font-medium text-[#111318] dark:text-white truncate">
                     <Mail className="w-3.5 h-3.5 text-[#F26522] shrink-0" />
                     <span className="truncate">care@aligadgets.com.bd</span>
                   </div>
@@ -93,7 +95,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                 </div>
                 <div>
                   <div className="text-[#6B7280] mb-0.5">Authenticity Promise</div>
-                  <div className="inline-flex items-center gap-1.5 font-medium text-white">
+                  <div className="inline-flex items-center gap-1.5 font-medium text-[#111318] dark:text-white">
                     <ShieldCheck className="w-3.5 h-3.5 text-[#4ADE80]" />
                     <span>Sealed IMEI Verified</span>
                   </div>
@@ -104,7 +106,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
 
             {/* Social Media Channels */}
             <div className="pt-2 flex flex-wrap items-center gap-3">
-              <span className="text-xs font-semibold text-white mr-1">Follow Us:</span>
+              <span className="text-xs font-semibold text-[#111318] dark:text-white mr-1">Follow Us:</span>
               <div className="flex flex-wrap items-center gap-2">
                 {/* Facebook */}
                 <a
@@ -113,7 +115,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                   rel="noopener noreferrer"
                   aria-label="AliGadgets on Facebook"
                   title="Facebook"
-                  className="w-9 h-9 rounded-lg bg-[#161922] dark:bg-[#0F1117] border border-white/10 flex items-center justify-center text-[#9CA3AF] hover:text-white hover:bg-[#1877F2] hover:border-[#1877F2] transition-colors"
+                  className="w-9 h-9 rounded-lg bg-white dark:bg-[#0F1117] border border-[#E5E7EB] dark:border-white/10 flex items-center justify-center text-[#4B5563] dark:text-[#9CA3AF] hover:text-white hover:bg-[#1877F2] hover:border-[#1877F2] transition-colors"
                 >
                   <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current" aria-hidden="true">
                     <path d="M13.5 21v-8.2h2.7l.4-3.2h-3.1V7.5c0-.9.3-1.6 1.6-1.6h1.7V3.1c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.4H7.5v3.2h2.7V21h3.3z" />
@@ -127,7 +129,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                   rel="noopener noreferrer"
                   aria-label="AliGadgets on Instagram"
                   title="Instagram"
-                  className="w-9 h-9 rounded-lg bg-[#161922] dark:bg-[#0F1117] border border-white/10 flex items-center justify-center text-[#9CA3AF] hover:text-white hover:bg-[#E1306C] hover:border-[#E1306C] transition-colors"
+                  className="w-9 h-9 rounded-lg bg-white dark:bg-[#0F1117] border border-[#E5E7EB] dark:border-white/10 flex items-center justify-center text-[#4B5563] dark:text-[#9CA3AF] hover:text-white hover:bg-[#E1306C] hover:border-[#E1306C] transition-colors"
                 >
                   <svg viewBox="0 0 24 24" className="w-4 h-4" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
                     <rect x="3" y="3" width="18" height="18" rx="5" />
@@ -143,7 +145,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                   rel="noopener noreferrer"
                   aria-label="AliGadgets on YouTube"
                   title="YouTube"
-                  className="w-9 h-9 rounded-lg bg-[#161922] dark:bg-[#0F1117] border border-white/10 flex items-center justify-center text-[#9CA3AF] hover:text-white hover:bg-[#FF0000] hover:border-[#FF0000] transition-colors"
+                  className="w-9 h-9 rounded-lg bg-white dark:bg-[#0F1117] border border-[#E5E7EB] dark:border-white/10 flex items-center justify-center text-[#4B5563] dark:text-[#9CA3AF] hover:text-white hover:bg-[#FF0000] hover:border-[#FF0000] transition-colors"
                 >
                   <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current" aria-hidden="true">
                     <path d="M21.6 7.2a2.7 2.7 0 0 0-1.9-1.9C18 4.8 12 4.8 12 4.8s-6 0-7.7.5a2.7 2.7 0 0 0-1.9 1.9A28 28 0 0 0 2 12a28 28 0 0 0 .4 4.8 2.7 2.7 0 0 0 1.9 1.9c1.7.5 7.7.5 7.7.5s6 0 7.7-.5a2.7 2.7 0 0 0 1.9-1.9A28 28 0 0 0 22 12a28 28 0 0 0-.4-4.8zM10 15V9l5.2 3-5.2 3z" />
@@ -157,7 +159,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                   rel="noopener noreferrer"
                   aria-label="AliGadgets on TikTok"
                   title="TikTok"
-                  className="w-9 h-9 rounded-lg bg-[#161922] dark:bg-[#0F1117] border border-white/10 flex items-center justify-center text-[#9CA3AF] hover:text-white hover:bg-[#1F242E] hover:border-white/40 transition-colors"
+                  className="w-9 h-9 rounded-lg bg-white dark:bg-[#0F1117] border border-[#E5E7EB] dark:border-white/10 flex items-center justify-center text-[#4B5563] dark:text-[#9CA3AF] hover:text-white hover:bg-[#1F242E] hover:border-white/40 transition-colors"
                 >
                   <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current" aria-hidden="true">
                     <path d="M16.6 5.8A4.2 4.2 0 0 1 15.5 3h-3v12.4a2.6 2.6 0 1 1-1.8-2.5V9.8a5.6 5.6 0 1 0 4.8 5.6V9.2a7.2 7.2 0 0 0 4.2 1.3V7.5a4.2 4.2 0 0 1-3.1-1.7z" />
@@ -171,7 +173,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                   rel="noopener noreferrer"
                   aria-label="Chat with AliGadgets on WhatsApp"
                   title="WhatsApp Support"
-                  className="w-9 h-9 rounded-lg bg-[#161922] dark:bg-[#0F1117] border border-white/10 flex items-center justify-center text-[#9CA3AF] hover:text-white hover:bg-[#16A34A] hover:border-[#16A34A] transition-colors"
+                  className="w-9 h-9 rounded-lg bg-white dark:bg-[#0F1117] border border-[#E5E7EB] dark:border-white/10 flex items-center justify-center text-[#4B5563] dark:text-[#9CA3AF] hover:text-white hover:bg-[#16A34A] hover:border-[#16A34A] transition-colors"
                 >
                   <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current" aria-hidden="true">
                     <path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.6 14.1c-.2.6-1.3 1.2-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.7-3-1.3-5-4.4-5.1-4.6-.2-.2-1.2-1.6-1.2-3.1s.8-2.2 1.1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .5-.1.7.5.3.7.9 2.2 1 2.4.1.2.1.4 0 .6-.1.2-.2.4-.4.6l-.5.6c-.2.2-.3.4-.1.7.2.3.9 1.5 2 2.4 1.4 1.2 2.5 1.6 2.9 1.8.3.2.5.1.7-.1.2-.2.8-1 1-1.3.2-.3.5-.3.8-.2.3.1 2 .9 2.3 1.1.3.2.5.3.6.4.1.2.1.8-.1 1.4z" />
@@ -185,7 +187,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                   rel="noopener noreferrer"
                   aria-label="AliGadgets on LinkedIn"
                   title="LinkedIn"
-                  className="w-9 h-9 rounded-lg bg-[#161922] dark:bg-[#0F1117] border border-white/10 flex items-center justify-center text-[#9CA3AF] hover:text-white hover:bg-[#0A66C2] hover:border-[#0A66C2] transition-colors"
+                  className="w-9 h-9 rounded-lg bg-white dark:bg-[#0F1117] border border-[#E5E7EB] dark:border-white/10 flex items-center justify-center text-[#4B5563] dark:text-[#9CA3AF] hover:text-white hover:bg-[#0A66C2] hover:border-[#0A66C2] transition-colors"
                 >
                   <svg viewBox="0 0 24 24" className="w-4 h-4 fill-current" aria-hidden="true">
                     <path d="M6.5 8.2a1.7 1.7 0 1 1 0-3.4 1.7 1.7 0 0 1 0 3.4zM5 19V9.8h3V19H5zm5.2 0V9.8h2.9v1.3h.1c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.7 2 3.7 4.7V19h-3v-4.2c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2V19h-3.6z" />
@@ -196,26 +198,26 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
           </div>
 
           <div className="lg:col-span-6 lg:pl-8 flex flex-col justify-between gap-4">
-            <div className="p-5 sm:p-6 rounded-2xl bg-[#161922] dark:bg-[#0F1117] border border-white/10">
-              <h3 className="text-sm font-semibold text-white">
+            <div className="p-5 sm:p-6 rounded-2xl bg-white dark:bg-[#0F1117] border border-[#E5E7EB] dark:border-white/10">
+              <h3 className="text-sm font-semibold text-[#111318] dark:text-white">
                 Flagship Drop &amp; Hot Deal Alerts
               </h3>
-              <p className="text-xs text-[#9CA3AF] mt-1 leading-relaxed">
+              <p className="text-xs text-[#4B5563] dark:text-[#9CA3AF] mt-1 leading-relaxed">
                 Get instant notification when Pre-Order batches arrive, 0% EMI bank offers update, or fresh ReNew units pass inspection.
               </p>
 
               {subscribedValue ? (
-                <div className="mt-4 flex items-center justify-between gap-3 p-3 rounded-lg bg-[#16A34A]/15 border border-[#4ADE80]/30 text-xs text-[#4ADE80]">
+                <div className="mt-4 flex items-center justify-between gap-3 p-3 rounded-lg bg-[#16A34A]/10 dark:bg-[#16A34A]/15 border border-[#16A34A]/30 dark:border-[#4ADE80]/30 text-xs text-[#15803D] dark:text-[#4ADE80]">
                   <div className="flex items-center gap-2 min-w-0">
                     <CheckCircle2 className="w-4 h-4 shrink-0" />
                     <span className="truncate">
-                      Subscribed for drops: <strong className="text-white">{subscribedValue}</strong>
+                      Subscribed for drops: <strong className="text-[#111318] dark:text-white">{subscribedValue}</strong>
                     </span>
                   </div>
                   <button
                     type="button"
                     onClick={() => setSubscribedValue(null)}
-                    className="text-[11px] text-[#D1D5DB] hover:text-white underline shrink-0 cursor-pointer"
+                    className="text-[11px] text-[#4B5563] dark:text-[#D1D5DB] hover:text-[#111318] dark:hover:text-white underline shrink-0 cursor-pointer"
                   >
                     Change
                   </button>
@@ -229,7 +231,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                     placeholder="Email or WhatsApp (+880 1XXX-XXXXXX)"
                     value={alertContact}
                     onChange={(e) => setAlertContact(e.target.value)}
-                    className="flex-1 px-3.5 py-2.5 rounded-lg bg-[#0F1115] border border-white/15 text-xs text-white placeholder:text-[#6B7280] focus:outline-none focus:border-[#F26522]"
+                    className="flex-1 px-3.5 py-2.5 rounded-lg bg-[#FAFAFA] dark:bg-[#0F1115] border border-[#D1D5DB] dark:border-white/15 text-xs text-[#111318] dark:text-white placeholder:text-[#6B7280] focus:outline-none focus:border-[#F26522]"
                   />
                   <button
                     type="submit"
@@ -242,12 +244,12 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
             </div>
 
             {/* App Store & Google Play Store Badges */}
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-2xl bg-[#161922] dark:bg-[#0F1117] border border-white/10">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-4 rounded-2xl bg-white dark:bg-[#0F1117] border border-[#E5E7EB] dark:border-white/10">
               <div>
-                <div className="text-xs font-semibold text-white">
+                <div className="text-xs font-semibold text-[#111318] dark:text-white">
                   AliGadgets Mobile App
                 </div>
-                <div className="text-[11px] text-[#9CA3AF] mt-0.5">
+                <div className="text-[11px] text-[#4B5563] dark:text-[#9CA3AF] mt-0.5">
                   Live IMEI tracker &amp; app-only flash drops
                 </div>
               </div>
@@ -311,10 +313,10 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
         </div>
 
         {/* Middle Row: Balanced 4-Column Enterprise Directory */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 py-10 border-b border-white/10">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-8 py-10 border-b border-[#E5E7EB] dark:border-white/10">
           {/* Column 1: All 10 Categories in compact 2-col layout */}
           <div className="lg:col-span-4">
-            <h3 className="text-xs font-semibold text-white mb-3.5">
+            <h3 className="text-xs font-semibold text-[#111318] dark:text-white mb-3.5">
               Shop Categories ({shopCategories.length})
             </h3>
             <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 text-xs">
@@ -323,7 +325,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                   <button
                     type="button"
                     onClick={() => onSelectCategory(cat.id)}
-                    className="text-left hover:text-white transition-colors cursor-pointer"
+                    className="text-left hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer"
                   >
                     {cat.label}
                   </button>
@@ -334,7 +336,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
 
           {/* Column 2: Top Authorized Brands in compact 2-col layout */}
           <div className="lg:col-span-3">
-            <h3 className="text-xs font-semibold text-white mb-3.5">
+            <h3 className="text-xs font-semibold text-[#111318] dark:text-white mb-3.5">
               Authorized Brands
             </h3>
             <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 text-xs">
@@ -343,7 +345,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                   <button
                     type="button"
                     onClick={() => onSelectBrand(brand)}
-                    className="text-left hover:text-white transition-colors cursor-pointer"
+                    className="text-left hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer"
                   >
                     {brand}
                   </button>
@@ -354,7 +356,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
 
           {/* Column 3: Financing, ReNew & B2B Services */}
           <div className="lg:col-span-3">
-            <h3 className="text-xs font-semibold text-white mb-3.5">
+            <h3 className="text-xs font-semibold text-[#111318] dark:text-white mb-3.5">
               Services &amp; Financing
             </h3>
             <ul className="space-y-2.5 text-xs">
@@ -362,7 +364,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                 <button
                   type="button"
                   onClick={() => onJumpToTool('emi')}
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   31-Bank 0% Credit Card EMI
                 </button>
@@ -371,7 +373,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                 <button
                   type="button"
                   onClick={() => onJumpToTool('cardless')}
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   Cardless EMI (30% Down Payment)
                 </button>
@@ -380,7 +382,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                 <button
                   type="button"
                   onClick={() => onJumpToTool('exchange')}
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   Instant Device Trade-In Estimator
                 </button>
@@ -389,7 +391,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                 <button
                   type="button"
                   onClick={onFilterRenew}
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   AliGadgets ReNew (Pre-Owned)
                 </button>
@@ -398,7 +400,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                 <button
                   type="button"
                   onClick={onFilterPreOrder}
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   Pre-Order Latest Flagships
                 </button>
@@ -407,7 +409,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                 <button
                   type="button"
                   onClick={onOpenCorporate}
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   Corporate B2B &amp; Bulk Quotes
                 </button>
@@ -417,7 +419,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
 
           {/* Column 4: Policies & Customer Care */}
           <div className="lg:col-span-2">
-            <h3 className="text-xs font-semibold text-white mb-3.5">
+            <h3 className="text-xs font-semibold text-[#111318] dark:text-white mb-3.5">
               Policies &amp; Care
             </h3>
             <ul className="space-y-2.5 text-xs">
@@ -430,7 +432,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                       'Every sealed device sold at AliGadgets carries either 1-Year Official International Warranty or AliGadgets Priority Care Coverage (6 months replacement coverage on ReNew units). Preserve the original retail box, IMEI invoice sticker, and accessories to validate rapid diagnostics.'
                     )
                   }
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   Warranty &amp; Claim Rules
                 </button>
@@ -444,7 +446,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                       'Hardware defects verified at any AliGadgets Care lab within 7 days of invoice qualify for an immediate unit swap, provided there is no physical liquid damage or unauthorized software modification.'
                     )
                   }
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   7-Day Return Policy
                 </button>
@@ -458,7 +460,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                       'Inside Dhaka Metro: same-day 3-hour courier dispatch with live IMEI verification before sealing. Outside Dhaka: 24–48 hour insured Steadfast/Pathao delivery with Cash on Delivery support after booking deposit.'
                     )
                   }
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   Delivery &amp; IMEI Check
                 </button>
@@ -472,7 +474,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                       'Cardless EMI applications require NID and income verification solely for installment underwriting and are never shared with third-party marketers. Bank EMI plans process directly on encrypted POS/SSLCommerz gateways.'
                     )
                   }
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   Privacy &amp; EMI Terms
                 </button>
@@ -481,7 +483,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                 <button
                   type="button"
                   onClick={onOpenTracking}
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   Track Order &amp; IMEI
                 </button>
@@ -490,7 +492,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                 <button
                   type="button"
                   onClick={() => onScrollToSection('guides')}
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   Buying Guides &amp; Tips
                 </button>
@@ -500,7 +502,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                   <button
                     type="button"
                     onClick={onOpenAdmin}
-                    className="text-[#FB7D42] hover:text-white font-semibold transition-colors cursor-pointer text-left"
+                    className="text-[#C84B0F] dark:text-[#FB7D42] hover:text-[#111318] dark:hover:text-white font-semibold transition-colors cursor-pointer text-left"
                   >
                     Admin &amp; Staff Console
                   </button>
@@ -511,8 +513,8 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
         </div>
 
         {/* Outlets Strip */}
-        <div className="py-5 border-b border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-3 text-xs">
-          <div className="inline-flex items-center gap-1.5 font-semibold text-white shrink-0">
+        <div className="py-5 border-b border-[#E5E7EB] dark:border-white/10 flex flex-col lg:flex-row lg:items-center justify-between gap-3 text-xs">
+          <div className="inline-flex items-center gap-1.5 font-semibold text-[#111318] dark:text-white shrink-0">
             <MapPin className="w-3.5 h-3.5 text-[#F26522]" />
             <span>Experience Centers:</span>
           </div>
@@ -522,12 +524,12 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
                 <button
                   type="button"
                   onClick={() => onScrollToSection('branches')}
-                  className="hover:text-white transition-colors cursor-pointer text-left"
+                  className="hover:text-[#111318] dark:hover:text-white transition-colors cursor-pointer text-left"
                 >
                   {branch.name}
                 </button>
                 {idx < BRANCH_LOCATIONS.length - 1 && (
-                  <span aria-hidden="true" className="text-[#374151]">
+                  <span aria-hidden="true" className="text-[#9CA3AF] dark:text-[#374151]">
                     ·
                   </span>
                 )}
@@ -537,8 +539,8 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
         </div>
 
         {/* Accepted Payment Methods Strip */}
-        <div className="py-5 border-b border-white/10 flex flex-col lg:flex-row lg:items-center justify-start gap-3.5 lg:gap-5 text-xs">
-          <div className="inline-flex items-center gap-1.5 font-semibold text-white shrink-0">
+        <div className="py-5 border-b border-[#E5E7EB] dark:border-white/10 flex flex-col lg:flex-row lg:items-center justify-start gap-3.5 lg:gap-5 text-xs">
+          <div className="inline-flex items-center gap-1.5 font-semibold text-[#111318] dark:text-white shrink-0">
             <CreditCard className="w-3.5 h-3.5 text-[#F26522]" />
             <span>Pay With:</span>
           </div>
@@ -551,7 +553,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
             <div
               title="VISA"
               aria-label="VISA"
-              className="h-9 w-16 rounded-md bg-white border border-white/20 px-1.5 py-1 flex items-center justify-center shadow-xs"
+              className="h-9 w-16 rounded-md bg-white border border-[#E5E7EB] dark:border-white/20 px-1.5 py-1 flex items-center justify-center shadow-xs"
             >
               <svg viewBox="0 0 48 18" className="w-10 h-4" aria-hidden="true">
                 <path
@@ -566,7 +568,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
             <div
               title="Mastercard"
               aria-label="Mastercard"
-              className="h-9 w-16 rounded-md bg-white border border-white/20 px-1.5 py-1 flex items-center justify-center shadow-xs"
+              className="h-9 w-16 rounded-md bg-white border border-[#E5E7EB] dark:border-white/20 px-1.5 py-1 flex items-center justify-center shadow-xs"
             >
               <svg viewBox="0 0 36 22" className="w-9 h-5.5" aria-hidden="true">
                 <circle cx="13" cy="11" r="7.5" fill="#EB001B" />
@@ -582,7 +584,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
             <div
               title="American Express"
               aria-label="American Express"
-              className="h-9 w-16 rounded-md bg-white border border-white/20 px-1.5 py-1 flex items-center justify-center shadow-xs"
+              className="h-9 w-16 rounded-md bg-white border border-[#E5E7EB] dark:border-white/20 px-1.5 py-1 flex items-center justify-center shadow-xs"
             >
               <svg viewBox="0 0 44 18" className="w-11 h-5" aria-hidden="true">
                 <rect x="2" y="1.5" width="40" height="15" rx="2.5" fill="#016FD0" />
@@ -604,7 +606,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
             {/* bKash (Real Brand Logo - White Background) */}
             <div
               title="bKash"
-              className="h-9 w-16 rounded-md bg-white border border-white/20 px-1.5 py-1 flex items-center justify-center shadow-xs overflow-hidden"
+              className="h-9 w-16 rounded-md bg-white border border-[#E5E7EB] dark:border-white/20 px-1.5 py-1 flex items-center justify-center shadow-xs overflow-hidden"
             >
               <img
                 src="/assets/payment/bkash.png"
@@ -617,7 +619,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
             {/* Nagad (Real Brand Logo - White Background) */}
             <div
               title="Nagad"
-              className="h-9 w-16 rounded-md bg-white border border-white/20 px-1.5 py-1 flex items-center justify-center shadow-xs overflow-hidden"
+              className="h-9 w-16 rounded-md bg-white border border-[#E5E7EB] dark:border-white/20 px-1.5 py-1 flex items-center justify-center shadow-xs overflow-hidden"
             >
               <img
                 src="/assets/payment/nagad.png"
@@ -630,7 +632,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
             {/* Rocket (Real Brand Logo - White Background) */}
             <div
               title="Rocket"
-              className="h-9 w-16 rounded-md bg-white border border-white/20 px-1.5 py-1 flex items-center justify-center shadow-xs overflow-hidden"
+              className="h-9 w-16 rounded-md bg-white border border-[#E5E7EB] dark:border-white/20 px-1.5 py-1 flex items-center justify-center shadow-xs overflow-hidden"
             >
               <img
                 src="/assets/payment/rocket.png"
@@ -644,7 +646,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
             <div
               title="0% Bank EMI (31 Banks)"
               aria-label="0% Bank EMI across 31 Banks"
-              className="h-9 w-16 rounded-md bg-white border border-white/20 flex flex-col items-center justify-center shadow-xs text-[#111318]"
+              className="h-9 w-16 rounded-md bg-white border border-[#E5E7EB] dark:border-white/20 flex flex-col items-center justify-center shadow-xs text-[#111318]"
             >
               <Landmark className="w-3.5 h-3.5 text-[#F26522]" aria-hidden="true" />
               <span className="font-mono text-[9px] font-extrabold leading-none mt-0.5 tracking-tight">
@@ -656,7 +658,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
             <div
               title="Cash on Delivery"
               aria-label="Cash on Delivery"
-              className="h-9 w-16 rounded-md bg-white border border-white/20 flex flex-col items-center justify-center shadow-xs text-[#111318]"
+              className="h-9 w-16 rounded-md bg-white border border-[#E5E7EB] dark:border-white/20 flex flex-col items-center justify-center shadow-xs text-[#111318]"
             >
               <Banknote className="w-3.5 h-3.5 text-[#16A34A]" aria-hidden="true" />
               <span className="font-mono text-[9px] font-extrabold leading-none mt-0.5 tracking-tight">
@@ -667,7 +669,7 @@ export const SiteFooter: React.FC<SiteFooterProps> = ({
         </div>
 
         {/* Bottom Copyright Bar */}
-        <div className="pt-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-[#9CA3AF]">
+        <div className="pt-5 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 text-xs text-[#4B5563] dark:text-[#9CA3AF]">
           <p>© 2026 AliGadgets Bangladesh. All prices listed in Bangladeshi Taka (BDT).</p>
           <p className="text-[11px] text-[#6B7280]">
             Sealed IMEI Verified · 31-Bank EMI · Nationwide Courier
