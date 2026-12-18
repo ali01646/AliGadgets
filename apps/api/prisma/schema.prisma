@@ -1,0 +1,202 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  admin
+  catalog_specialist
+  inventory_officer
+  taxonomy_curator
+  order_officer
+}
+
+enum Permission {
+  manage_products
+  manage_inventory
+  manage_taxonomy
+  manage_orders
+  manage_staff
+}
+
+enum ProductCondition {
+  BRAND_NEW
+  CERTIFIED_PRE_OWNED
+}
+
+enum ProductStatus {
+  IN_STOCK
+  LIMITED_STOCK
+  PRE_ORDER
+}
+
+enum OrderStage {
+  PLACED
+  IMEI_VERIFIED
+  DISPATCHED
+  OUT_FOR_DELIVERY
+  DELIVERED
+}
+
+model User {
+  id           String       @id @default(cuid())
+  email        String       @unique
+  passwordHash String
+  name         String
+  department   String       @default("")
+  designation  String?
+  phone        String?
+  branch       String?
+  notes        String?
+  role         Role         @default(catalog_specialist)
+  permissions  Permission[] @default([])
+  active       Boolean      @default(true)
+  assignedBy   String?
+  createdAt    DateTime     @default(now())
+  updatedAt    DateTime     @updatedAt
+
+  @@index([role])
+}
+
+model Category {
+  id                String        @id
+  label             String
+  tagline           String        @default("")
+  featuredProductId String?
+  featuredBrands    String[]      @default([])
+  sortOrder         Int           @default(0)
+  isArchived        Boolean       @default(false)
+  updatedBy         String?
+  createdAt         DateTime      @default(now())
+  updatedAt         DateTime      @updatedAt
+  subCategories     SubCategory[]
+  products          Product[]
+
+  @@index([isArchived, sortOrder])
+}
+
+model SubCategory {
+  categoryId  String
+  slug        String
+  label       String
+  description String   @default("")
+  sortOrder   Int      @default(0)
+  category    Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@id([categoryId, slug])
+}
+
+model Brand {
+  id         String    @id
+  name       String    @unique
+  origin     String    @default("")
+  specialty  String    @default("")
+  categories Json      @default("[]")
+  sortOrder  Int       @default(0)
+  isArchived Boolean   @default(false)
+  updatedBy  String?
+  createdAt  DateTime  @default(now())
+  updatedAt  DateTime  @updatedAt
+  products   Product[]
+
+  @@index([isArchived, sortOrder])
+}
+
+model Product {
+  id                String           @id
+  name              String
+  brandId           String
+  brand             Brand            @relation(fields: [brandId], references: [id])
+  categoryId        String
+  category          Category         @relation(fields: [categoryId], references: [id])
+  subCategoryId     String           @default("general")
+  subCategoryLabel  String           @default("Flagship")
+  condition         ProductCondition @default(BRAND_NEW)
+  batteryHealthNote String?
+  tagline           String           @default("")
+  image             String?
+  illustrationType  String?
+  status            ProductStatus    @default(IN_STOCK)
+  warrantySummary   String           @default("")
+  specs             Json             @default("{}")
+  featured          Boolean          @default(false)
+  isHotDeal         Boolean          @default(false)
+  emiZeroEligible   Boolean          @default(false)
+  description       String           @default("")
+  sortOrder         Int              @default(0)
+  isArchived        Boolean          @default(false)
+  updatedBy         String?
+  createdAt         DateTime         @default(now())
+  updatedAt         DateTime         @updatedAt
+  variants          ProductVariant[]
+  colors            ProductColor[]
+  orderItems        OrderItem[]
+
+  @@index([isArchived, sortOrder])
+  @@index([categoryId])
+  @@index([brandId])
+}
+
+model ProductVariant {
+  id           String  @id @default(cuid())
+  productId    String
+  product      Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  label        String
+  price        Int
+  regularPrice Int?
+  sortOrder    Int     @default(0)
+
+  @@unique([productId, label])
+}
+
+model ProductColor {
+  id        String  @id @default(cuid())
+  productId String
+  product   Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+  name      String
+  hex       String
+  sortOrder Int     @default(0)
+
+  @@unique([productId, name])
+}
+
+model Order {
+  id                  String      @id
+  customerName        String
+  phone               String
+  address             String
+  deliveryMethod      String
+  paymentMethod       String
+  total               Int
+  itemsCount          Int         @default(0)
+  stage               OrderStage  @default(IMEI_VERIFIED)
+  imeiSerial          String      @default("")
+  courierPartner      String      @default("")
+  courierTrackingCode String      @default("")
+  assignedTo          String      @default("")
+  createdAt           DateTime    @default(now())
+  updatedAt           DateTime    @updatedAt
+  items               OrderItem[]
+
+  @@index([phone])
+  @@index([stage])
+  @@index([createdAt])
+}
+
+model OrderItem {
+  id           String   @id @default(cuid())
+  orderId      String
+  order        Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId    String?
+  product      Product? @relation(fields: [productId], references: [id], onDelete: SetNull)
+  name         String
+  brand        String
+  variantLabel String
+  colorName    String
+  quantity     Int      @default(1)
+  unitPrice    Int
+}

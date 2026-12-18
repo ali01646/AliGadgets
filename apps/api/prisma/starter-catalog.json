@@ -1,0 +1,2073 @@
+{
+  "categories": [
+    {
+      "id": "phones-tablets",
+      "label": "Smartphones",
+      "tagline": "Flagship iPhones, Android powerhouses, foldables & ReNew certified pre-owned.",
+      "featuredBrands": [
+        "Apple",
+        "Samsung",
+        "Google",
+        "Xiaomi",
+        "OnePlus",
+        "Nothing"
+      ],
+      "featuredProductId": "iphone-16-pro-max",
+      "subCategories": [
+        {
+          "id": "iphone",
+          "label": "Apple iPhone",
+          "description": "Pro Max, Pro & Standard LL/A / ZP/A"
+        },
+        {
+          "id": "android-flagship",
+          "label": "Android Flagships",
+          "description": "Galaxy S Ultra, Xiaomi, Pixel & Nothing"
+        },
+        {
+          "id": "foldables",
+          "label": "Foldables",
+          "description": "Galaxy Z Fold & Flip Series"
+        },
+        {
+          "id": "renew-phones",
+          "label": "ReNew Pre-Owned",
+          "description": "42-Point Lab Checked Used Phones"
+        }
+      ]
+    },
+    {
+      "id": "tablets-ipads",
+      "label": "Tablets & iPads",
+      "tagline": "M4 Tandem OLED iPads and AMOLED creator slates with stylus support.",
+      "featuredBrands": [
+        "Apple",
+        "Samsung"
+      ],
+      "featuredProductId": "ipad-pro-m4-11",
+      "subCategories": [
+        {
+          "id": "ipad-tablets",
+          "label": "Apple iPad Pro & Air",
+          "description": "M4 OLED & M3 Portable Canvases"
+        },
+        {
+          "id": "android-tablets",
+          "label": "Galaxy Tab & Android",
+          "description": "Dynamic AMOLED 2X & S Pen Included"
+        }
+      ]
+    },
+    {
+      "id": "mac-laptops",
+      "label": "Laptops & Mac",
+      "tagline": "Apple Silicon MacBooks, Mac mini desktops, and OLED gaming ultrabooks.",
+      "featuredBrands": [
+        "Apple",
+        "Asus",
+        "Lenovo"
+      ],
+      "featuredProductId": "macbook-air-m4-13",
+      "subCategories": [
+        {
+          "id": "macbook-air",
+          "label": "MacBook Air",
+          "description": "13-inch & 15-inch M4 Ultraportables"
+        },
+        {
+          "id": "macbook-pro",
+          "label": "MacBook Pro",
+          "description": "M4 Pro & ReNew Workstations"
+        },
+        {
+          "id": "gaming-ultrabooks",
+          "label": "Gaming & Ultrabooks",
+          "description": "ROG Zephyrus OLED & ThinkPad X1"
+        },
+        {
+          "id": "mac-desktop",
+          "label": "Mac mini & Desktops",
+          "description": "Compact M4 & M4 Pro Studio Boxes"
+        }
+      ]
+    },
+    {
+      "id": "pc-monitors",
+      "label": "PC & Monitors",
+      "tagline": "240Hz 4K OLED studio displays, Gen4 NVMe SSDs, and pro peripherals.",
+      "featuredBrands": [
+        "LG",
+        "Samsung"
+      ],
+      "featuredProductId": "lg-ultragear-32-oled",
+      "subCategories": [
+        {
+          "id": "monitors",
+          "label": "4K & Gaming Monitors",
+          "description": "OLED 240Hz & Color-Calibrated Panels"
+        },
+        {
+          "id": "storage-ssd",
+          "label": "Portable & NVMe SSD",
+          "description": "2000MB/s USB 3.2 & PCIe Gen4 Drives"
+        }
+      ]
+    },
+    {
+      "id": "audio-sound",
+      "label": "Audio & Sound",
+      "tagline": "Studio ANC headphones, spatial earbuds, and iconic wireless speakers.",
+      "featuredBrands": [
+        "Apple",
+        "Sony",
+        "Marshall",
+        "JBL"
+      ],
+      "featuredProductId": "sony-wh1000xm5",
+      "subCategories": [
+        {
+          "id": "earbuds",
+          "label": "True Wireless Earbuds",
+          "description": "AirPods Pro, Galaxy Buds & ANC Pods"
+        },
+        {
+          "id": "headphones",
+          "label": "Over-Ear ANC",
+          "description": "Sony WH-1000XM5 & Studio Cans"
+        },
+        {
+          "id": "speakers",
+          "label": "Wireless Speakers",
+          "description": "Marshall Home & JBL Outdoor Audio"
+        }
+      ]
+    },
+    {
+      "id": "wearables",
+      "label": "Smartwatches",
+      "tagline": "Titanium adventure watches and everyday biometric wearables.",
+      "featuredBrands": [
+        "Apple",
+        "Samsung"
+      ],
+      "featuredProductId": "watch-ultra-2-airpods-pro",
+      "subCategories": [
+        {
+          "id": "apple-watch",
+          "label": "Apple Watch",
+          "description": "Ultra 2 Titanium & Series 10"
+        },
+        {
+          "id": "galaxy-watch",
+          "label": "Galaxy Watch",
+          "description": "Watch Ultra & Classic LTE"
+        }
+      ]
+    },
+    {
+      "id": "power-charging",
+      "label": "Power & GaN",
+      "tagline": "High-wattage GaN adapters, MagSafe stands, and airline-safe power banks.",
+      "featuredBrands": [
+        "Anker",
+        "Baseus",
+        "Apple"
+      ],
+      "featuredProductId": "anker-prime-27650",
+      "subCategories": [
+        {
+          "id": "power-banks",
+          "label": "Power Banks",
+          "description": "250W Laptop & MagSafe Packs"
+        },
+        {
+          "id": "gan-chargers",
+          "label": "GaN Fast Chargers",
+          "description": "65W to 140W Multi-Port Adapters"
+        },
+        {
+          "id": "hubs-cables",
+          "label": "Hubs & Cables",
+          "description": "Thunderbolt Docks & Braided USB-C"
+        }
+      ]
+    },
+    {
+      "id": "creator-gear",
+      "label": "Creator & Drones",
+      "tagline": "4K aerial drones, 1-inch pocket vlog cameras, and wireless microphones.",
+      "featuredBrands": [
+        "DJI",
+        "Sony"
+      ],
+      "featuredProductId": "dji-mini-4-pro",
+      "subCategories": [
+        {
+          "id": "drones",
+          "label": "Camera Drones",
+          "description": "Sub-249g 4K HDR Flight Kits"
+        },
+        {
+          "id": "gimbals-mics",
+          "label": "Pocket Cams & Gimbals",
+          "description": "Osmo Pocket 3 & Stabilizers"
+        }
+      ]
+    },
+    {
+      "id": "network-smart",
+      "label": "Networking & Smart",
+      "tagline": "Tri-band Wi-Fi 7 mesh routers, smart home hubs, and 4K streaming gear.",
+      "featuredBrands": [
+        "TP-Link",
+        "Apple"
+      ],
+      "featuredProductId": "tplink-deco-wifi7",
+      "subCategories": [
+        {
+          "id": "wifi-routers",
+          "label": "Wi-Fi 7 Mesh & Routers",
+          "description": "Multi-Gigabit Whole-Home Coverage"
+        }
+      ]
+    },
+    {
+      "id": "cases-style",
+      "label": "Design & Carry",
+      "tagline": "Architectural MagSafe cases, leather sleeves, and daily tech organizers.",
+      "featuredBrands": [
+        "Apple",
+        "Baseus",
+        "Anker"
+      ],
+      "featuredProductId": "magsafe-aramid-kit",
+      "subCategories": [
+        {
+          "id": "magsafe-cases",
+          "label": "MagSafe Cases",
+          "description": "Aramid Fiber & Fine Leather Protection"
+        },
+        {
+          "id": "sleeves-carry",
+          "label": "Sleeves & Pouches",
+          "description": "MacBook Carry & Cable Organizers"
+        }
+      ]
+    }
+  ],
+  "brands": [
+    {
+      "name": "Apple",
+      "origin": "Cupertino · Official & Global",
+      "specialty": "iPhone, MacBook, Mac mini, iPad, Watch & AirPods",
+      "categories": [
+        {
+          "categoryId": "phones-tablets",
+          "label": "iPhone",
+          "subCategoryId": "iphone"
+        },
+        {
+          "categoryId": "mac-laptops",
+          "label": "MacBook",
+          "subCategoryId": "macbook-air"
+        },
+        {
+          "categoryId": "tablets-ipads",
+          "label": "iPad Pro",
+          "subCategoryId": "ipad-tablets"
+        },
+        {
+          "categoryId": "wearables",
+          "label": "Watch",
+          "subCategoryId": "apple-watch"
+        },
+        {
+          "categoryId": "audio-sound",
+          "label": "AirPods",
+          "subCategoryId": "earbuds"
+        }
+      ]
+    },
+    {
+      "name": "Samsung",
+      "origin": "Seoul · Flagship & Storage",
+      "specialty": "Galaxy S Ultra, Z Foldables, Tab, Watch & SSD",
+      "categories": [
+        {
+          "categoryId": "phones-tablets",
+          "label": "S25 Ultra",
+          "subCategoryId": "android-flagship"
+        },
+        {
+          "categoryId": "phones-tablets",
+          "label": "Z Fold6",
+          "subCategoryId": "foldables"
+        },
+        {
+          "categoryId": "tablets-ipads",
+          "label": "Galaxy Tab",
+          "subCategoryId": "android-tablets"
+        },
+        {
+          "categoryId": "pc-monitors",
+          "label": "Portable SSD",
+          "subCategoryId": "storage-ssd"
+        }
+      ]
+    },
+    {
+      "name": "Google",
+      "origin": "Mountain View · Tensor AI",
+      "specialty": "Pixel Flagship Camera & Pure Android",
+      "categories": [
+        {
+          "categoryId": "phones-tablets",
+          "label": "Pixel 9 Pro",
+          "subCategoryId": "android-flagship"
+        }
+      ]
+    },
+    {
+      "name": "OnePlus",
+      "origin": "Shenzhen · OxygenOS Flagship",
+      "specialty": "Fast-Charge Flagships & Pro Displays",
+      "categories": [
+        {
+          "categoryId": "phones-tablets",
+          "label": "OnePlus 13",
+          "subCategoryId": "android-flagship"
+        }
+      ]
+    },
+    {
+      "name": "Xiaomi",
+      "origin": "Beijing · Leica Imaging",
+      "specialty": "Xiaomi Ultra Optics & Smart Ecosystem",
+      "categories": [
+        {
+          "categoryId": "phones-tablets",
+          "label": "Xiaomi 15 Ultra",
+          "subCategoryId": "android-flagship"
+        }
+      ]
+    },
+    {
+      "name": "Nothing",
+      "origin": "London · Transparent Design",
+      "specialty": "Glyph Interface & Clean Minimalist Android",
+      "categories": [
+        {
+          "categoryId": "phones-tablets",
+          "label": "Nothing Phone",
+          "subCategoryId": "android-flagship"
+        }
+      ]
+    },
+    {
+      "name": "Asus",
+      "origin": "Taipei · ROG Studio & Gaming",
+      "specialty": "ROG Zephyrus OLED Laptops & ProArt",
+      "categories": [
+        {
+          "categoryId": "mac-laptops",
+          "label": "ROG Zephyrus",
+          "subCategoryId": "gaming-ultrabooks"
+        }
+      ]
+    },
+    {
+      "name": "Lenovo",
+      "origin": "Global · ThinkPad Precision",
+      "specialty": "Carbon Business Ultrabooks & Yoga OLED",
+      "categories": [
+        {
+          "categoryId": "mac-laptops",
+          "label": "ThinkPad X1",
+          "subCategoryId": "gaming-ultrabooks"
+        }
+      ]
+    },
+    {
+      "name": "LG",
+      "origin": "Seoul · OLED Reference Panels",
+      "specialty": "UltraGear 4K 240Hz OLED & Studio Displays",
+      "categories": [
+        {
+          "categoryId": "pc-monitors",
+          "label": "OLED Monitors",
+          "subCategoryId": "monitors"
+        }
+      ]
+    },
+    {
+      "name": "Sony",
+      "origin": "Tokyo · Reference Audio",
+      "specialty": "Industry-Leading ANC & Hi-Res Sound",
+      "categories": [
+        {
+          "categoryId": "audio-sound",
+          "label": "ANC Headphones",
+          "subCategoryId": "headphones"
+        }
+      ]
+    },
+    {
+      "name": "Marshall",
+      "origin": "London · Acoustic Heritage",
+      "specialty": "Iconic Brass & Textured Vinyl Speakers",
+      "categories": [
+        {
+          "categoryId": "audio-sound",
+          "label": "Home Speakers",
+          "subCategoryId": "speakers"
+        }
+      ]
+    },
+    {
+      "name": "JBL",
+      "origin": "Los Angeles · Portable Pro Sound",
+      "specialty": "IP67 Waterproof & PartyBoost Audio",
+      "categories": [
+        {
+          "categoryId": "audio-sound",
+          "label": "Outdoor Speakers",
+          "subCategoryId": "speakers"
+        }
+      ]
+    },
+    {
+      "name": "Anker",
+      "origin": "Global · #1 Charging Tech",
+      "specialty": "250W Prime Power & GaN II Chargers",
+      "categories": [
+        {
+          "categoryId": "power-charging",
+          "label": "Power Banks",
+          "subCategoryId": "power-banks"
+        },
+        {
+          "categoryId": "power-charging",
+          "label": "GaN Chargers",
+          "subCategoryId": "gan-chargers"
+        }
+      ]
+    },
+    {
+      "name": "DJI",
+      "origin": "Shenzhen · Aerial & Creator",
+      "specialty": "Mini Drones, Osmo Pocket & Pro Mics",
+      "categories": [
+        {
+          "categoryId": "creator-gear",
+          "label": "Drones",
+          "subCategoryId": "drones"
+        },
+        {
+          "categoryId": "creator-gear",
+          "label": "Osmo Pocket 3",
+          "subCategoryId": "gimbals-mics"
+        }
+      ]
+    },
+    {
+      "name": "TP-Link",
+      "origin": "Global · Wi-Fi 7 Networking",
+      "specialty": "Deco Tri-Band Mesh & Multi-Gigabit",
+      "categories": [
+        {
+          "categoryId": "network-smart",
+          "label": "Wi-Fi 7 Mesh",
+          "subCategoryId": "wifi-routers"
+        }
+      ]
+    },
+    {
+      "name": "Baseus",
+      "origin": "Global · Smart Accessories",
+      "specialty": "USB-C Hubs, GaN Bricks & Tech Carry",
+      "categories": [
+        {
+          "categoryId": "power-charging",
+          "label": "Hubs & GaN",
+          "subCategoryId": "hubs-cables"
+        },
+        {
+          "categoryId": "cases-style",
+          "label": "MagSafe Carry",
+          "subCategoryId": "magsafe-cases"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "iphone-16-pro-max",
+      "name": "iPhone 16 Pro Max",
+      "brand": "Apple",
+      "category": "phones-tablets",
+      "subCategoryId": "iphone",
+      "subCategoryLabel": "Apple iPhone",
+      "condition": "Brand New",
+      "tagline": "Grade 5 Titanium · A18 Pro · 4K 120fps Dolby Vision",
+      "image": "/assets/images/product_iphone_titanium_1797134168088.jpg",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Official Apple & AliGadgets Care",
+      "featured": true,
+      "isHotDeal": true,
+      "emiZeroEligible": true,
+      "description": "Engineered in aerospace-grade titanium with the 6.9-inch Super Retina XDR display, dedicated Camera Control button, and 5x tetraprism optical telephoto lens. Includes sealed unit verification.",
+      "variants": [
+        {
+          "label": "256GB (USA LL/A)",
+          "price": 142999,
+          "regularPrice": 152999
+        },
+        {
+          "label": "256GB (Singapore ZP/A)",
+          "price": 145499,
+          "regularPrice": 154999
+        },
+        {
+          "label": "512GB (Singapore ZP/A)",
+          "price": 168999,
+          "regularPrice": 176999
+        },
+        {
+          "label": "1TB (Singapore ZP/A)",
+          "price": 194999,
+          "regularPrice": 204999
+        }
+      ],
+      "colors": [
+        {
+          "name": "Desert Titanium",
+          "hex": "#C2A890"
+        },
+        {
+          "name": "Natural Titanium",
+          "hex": "#9A968E"
+        },
+        {
+          "name": "Black Titanium",
+          "hex": "#2B2B2E"
+        },
+        {
+          "name": "White Titanium",
+          "hex": "#EAE8E3"
+        }
+      ],
+      "specs": {
+        "display": "6.9\" Super Retina XDR OLED, 120Hz ProMotion",
+        "chipset": "Apple A18 Pro (3nm, 6-core GPU)",
+        "camera": "48MP Main + 48MP Ultra Wide + 12MP 5x Telephoto",
+        "battery": "4,685 mAh · Up to 33 hrs video · 25W MagSafe",
+        "connectivity": "5G, Wi-Fi 7, USB-C 3 (10Gb/s), Dual eSIM / Physical",
+        "weight": "227g · Grade 5 Titanium"
+      }
+    },
+    {
+      "id": "macbook-air-m4-13",
+      "name": "MacBook Air 13\" M4",
+      "brand": "Apple",
+      "category": "mac-laptops",
+      "subCategoryId": "macbook-air",
+      "subCategoryLabel": "MacBook Air",
+      "condition": "Brand New",
+      "tagline": "Apple M4 10-Core · 16GB Unified Memory · Liquid Retina",
+      "image": "/assets/images/product_macbook_silver_1797134168171.jpg",
+      "status": "In Stock",
+      "warrantySummary": "1 Year International Apple Warranty",
+      "featured": true,
+      "isHotDeal": true,
+      "emiZeroEligible": true,
+      "description": "Silent fanless aluminum unibody powered by the M4 chip with 16GB baseline unified memory, 12MP Center Stage camera, and dual external 6K display support.",
+      "variants": [
+        {
+          "label": "16GB / 256GB SSD (13\")",
+          "price": 138499,
+          "regularPrice": 146999
+        },
+        {
+          "label": "16GB / 512GB SSD (13\")",
+          "price": 159999,
+          "regularPrice": 168500
+        },
+        {
+          "label": "24GB / 512GB SSD (15\")",
+          "price": 189999,
+          "regularPrice": 198000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Sky Blue",
+          "hex": "#B8C9D9"
+        },
+        {
+          "name": "Silver",
+          "hex": "#D8DADF"
+        },
+        {
+          "name": "Starlight",
+          "hex": "#DFD8C8"
+        },
+        {
+          "name": "Midnight",
+          "hex": "#232934"
+        }
+      ],
+      "specs": {
+        "display": "13.6\" Liquid Retina IPS, 500 nits, P3 Wide Color",
+        "chipset": "Apple M4 (10-Core CPU, up to 10-Core GPU)",
+        "camera": "12MP Center Stage + 3-Mic Array",
+        "battery": "53.8Wh · Up to 18 hrs wireless web · MagSafe 3",
+        "connectivity": "2x Thunderbolt 4, Wi-Fi 6E, Bluetooth 5.3",
+        "weight": "1.24 kg · 11.3mm thin"
+      }
+    },
+    {
+      "id": "macbook-pro-14-m4",
+      "name": "MacBook Pro 14\" M4 Pro",
+      "brand": "Apple",
+      "category": "mac-laptops",
+      "subCategoryId": "macbook-pro",
+      "subCategoryLabel": "MacBook Pro",
+      "condition": "Brand New",
+      "tagline": "M4 Pro 12-Core · 24GB RAM · 120Hz XDR Mini-LED",
+      "image": "/assets/images/product_macbook_silver_1797134168171.jpg",
+      "status": "In Stock",
+      "warrantySummary": "1 Year International Apple Warranty",
+      "emiZeroEligible": true,
+      "description": "Pro studio workstation featuring Liquid Retina XDR 1,600-nit Mini-LED display, Thunderbolt 5 ports, HDMI 2.1, SDXC reader, and sustained active cooling.",
+      "variants": [
+        {
+          "label": "24GB / 512GB SSD (M4 Pro)",
+          "price": 248999,
+          "regularPrice": 262000
+        },
+        {
+          "label": "48GB / 1TB SSD (M4 Max)",
+          "price": 378999,
+          "regularPrice": 395000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Space Black",
+          "hex": "#1F2024"
+        },
+        {
+          "name": "Silver",
+          "hex": "#D8DADF"
+        }
+      ],
+      "specs": {
+        "display": "14.2\" Liquid Retina XDR Mini-LED, 120Hz ProMotion",
+        "chipset": "Apple M4 Pro (12-Core CPU, 16-Core GPU)",
+        "camera": "12MP Center Stage + Studio 3-Mic Array",
+        "battery": "72.4Wh · Up to 22 hrs video · 96W USB-C",
+        "connectivity": "3x Thunderbolt 5, HDMI, SDXC, MagSafe 3",
+        "weight": "1.60 kg · Space Black Anodized"
+      }
+    },
+    {
+      "id": "mac-mini-m4",
+      "name": "Apple Mac mini M4 Desktop",
+      "brand": "Apple",
+      "category": "mac-laptops",
+      "subCategoryId": "mac-desktop",
+      "subCategoryLabel": "Mac mini & Desktops",
+      "condition": "Brand New",
+      "illustrationType": "macmini",
+      "tagline": "5x5-Inch Footprint · Apple M4 · 16GB Unified Memory",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Official Apple Warranty",
+      "emiZeroEligible": true,
+      "description": "Re-architected compact aluminum desktop featuring front-facing USB-C ports, Gigabit Ethernet, HDMI, and triple Thunderbolt 4/5 connectivity.",
+      "variants": [
+        {
+          "label": "16GB / 256GB (M4 10-Core)",
+          "price": 78999,
+          "regularPrice": 84999
+        },
+        {
+          "label": "24GB / 512GB (M4 Pro)",
+          "price": 169999,
+          "regularPrice": 179000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Anodized Silver",
+          "hex": "#D7D9DF"
+        }
+      ],
+      "specs": {
+        "display": "Supports up to 3 External Displays (6K)",
+        "chipset": "Apple M4 (10-Core CPU, 10-Core GPU)",
+        "camera": "Built-in Speaker + 3.5mm High-Impedance Jack",
+        "battery": "155W Integrated Internal Power Supply",
+        "connectivity": "3x Thunderbolt, 2x Front USB-C, HDMI, Ethernet",
+        "weight": "670g · 12.7 x 12.7 cm"
+      }
+    },
+    {
+      "id": "asus-rog-zephyrus-g16",
+      "name": "Asus ROG Zephyrus G16 OLED",
+      "brand": "Asus",
+      "category": "mac-laptops",
+      "subCategoryId": "gaming-ultrabooks",
+      "subCategoryLabel": "Gaming & Ultrabooks",
+      "condition": "Brand New",
+      "image": "/assets/images/product_oled_creator_laptop_1797227786955.jpg",
+      "illustrationType": "laptop",
+      "tagline": "16\" 240Hz Nebula OLED · RTX 4070 · CNC Aluminum",
+      "status": "In Stock",
+      "warrantySummary": "2 Years Official Asus Global Warranty",
+      "emiZeroEligible": true,
+      "description": "Ultra-thin CNC-milled aluminum creator & gaming powerhouse combining Intel Core Ultra 9, GeForce RTX 4070 graphics, and a 240Hz Pantone-validated OLED screen.",
+      "variants": [
+        {
+          "label": "16GB / 1TB SSD / RTX 4070",
+          "price": 229999,
+          "regularPrice": 245000
+        },
+        {
+          "label": "32GB / 2TB SSD / RTX 4080",
+          "price": 319999,
+          "regularPrice": 339000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Eclipse Gray",
+          "hex": "#2B2E36"
+        },
+        {
+          "name": "Platinum White",
+          "hex": "#E5E7EB"
+        }
+      ],
+      "specs": {
+        "display": "16\" 2.5K ROG Nebula OLED, 240Hz, G-Sync",
+        "chipset": "Intel Core Ultra 9 185H + NVIDIA RTX 4070",
+        "camera": "1080p FHD IR Windows Hello Webcam",
+        "battery": "90Wh · 200W Fast Charge + 100W USB-C PD",
+        "connectivity": "Wi-Fi 6E, Thunderbolt 4, HDMI 2.1, SD Reader",
+        "weight": "1.85 kg · 14.9mm thin"
+      }
+    },
+    {
+      "id": "lenovo-thinkpad-x1-carbon",
+      "name": "Lenovo ThinkPad X1 Carbon Gen 12",
+      "brand": "Lenovo",
+      "category": "mac-laptops",
+      "subCategoryId": "gaming-ultrabooks",
+      "subCategoryLabel": "Gaming & Ultrabooks",
+      "condition": "Brand New",
+      "image": "/assets/images/product_oled_creator_laptop_1797227786955.jpg",
+      "illustrationType": "laptop",
+      "tagline": "Carbon-Weave 1.09kg · Core Ultra 7 · Enterprise Security",
+      "status": "In Stock",
+      "warrantySummary": "3 Years Lenovo Premier Onsite Support",
+      "emiZeroEligible": true,
+      "description": "MIL-STD-810H tested executive ultrabook crafted from recycled carbon fiber with a 2.8K anti-glare OLED panel and legendary tactile ThinkPad keyboard.",
+      "variants": [
+        {
+          "label": "32GB LPDDR5x / 1TB Gen4 SSD",
+          "price": 214999,
+          "regularPrice": 229000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Deep Carbon Black",
+          "hex": "#1A1C20"
+        }
+      ],
+      "specs": {
+        "display": "14\" 2.8K 120Hz Anti-Glare OLED, 400 nits",
+        "chipset": "Intel Core Ultra 7 155H vPro",
+        "camera": "8MP UHD + IR + Computer Vision Presence",
+        "battery": "57Wh · Rapid Charge 80% in 60 mins",
+        "connectivity": "2x Thunderbolt 4, 2x USB-A, HDMI 2.1, Wi-Fi 6E",
+        "weight": "1.09 kg · Carbon-Fiber Chassis"
+      }
+    },
+    {
+      "id": "galaxy-s25-ultra",
+      "name": "Samsung Galaxy S25 Ultra",
+      "brand": "Samsung",
+      "category": "phones-tablets",
+      "subCategoryId": "android-flagship",
+      "subCategoryLabel": "Android Flagships",
+      "condition": "Brand New",
+      "tagline": "Snapdragon 8 Elite · Titanium Frame · Integrated S Pen",
+      "image": "/assets/images/product_galaxy_ultra_1797134168091.jpg",
+      "status": "In Stock",
+      "warrantySummary": "12 Months AliGadgets Priority Replacement",
+      "featured": true,
+      "isHotDeal": true,
+      "emiZeroEligible": true,
+      "description": "Built for creators and power users with Gorilla Armor 2 anti-reflective glass, 200MP quad camera array with 100x Space Zoom, and customized Snapdragon 8 Elite.",
+      "variants": [
+        {
+          "label": "12GB / 256GB (Global)",
+          "price": 106499,
+          "regularPrice": 118999
+        },
+        {
+          "label": "12GB / 512GB (Global)",
+          "price": 118999,
+          "regularPrice": 132000
+        },
+        {
+          "label": "16GB / 1TB (Global)",
+          "price": 146999,
+          "regularPrice": 159000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Titanium Gray",
+          "hex": "#8A8982"
+        },
+        {
+          "name": "Titanium Black",
+          "hex": "#242529"
+        },
+        {
+          "name": "Titanium Silverblue",
+          "hex": "#A4B5C6"
+        }
+      ],
+      "specs": {
+        "display": "6.9\" Dynamic LTPO AMOLED 2X, 120Hz, 2600 nits",
+        "chipset": "Qualcomm Snapdragon 8 Elite for Galaxy (3nm)",
+        "camera": "200MP Wide + 50MP Ultra Wide + 50MP 5x + 10MP 3x",
+        "battery": "5,000 mAh · 45W Wired · 15W Qi2 Ready",
+        "connectivity": "5G, Wi-Fi 7, UWB, USB-C 3.2, Dual SIM + eSIM",
+        "weight": "218g · Grade 5 Titanium + S Pen"
+      }
+    },
+    {
+      "id": "xiaomi-15-ultra",
+      "name": "Xiaomi 15 Ultra Leica Edition",
+      "brand": "Xiaomi",
+      "category": "phones-tablets",
+      "subCategoryId": "android-flagship",
+      "subCategoryLabel": "Android Flagships",
+      "condition": "Brand New",
+      "image": "/assets/images/product_pixel_flagship_1797227784878.jpg",
+      "illustrationType": "pixel",
+      "tagline": "1-Inch Leica Summilux · 200MP Periscope · Snapdragon 8 Elite",
+      "status": "Pre-Order",
+      "warrantySummary": "1 Year Official & AliGadgets Care",
+      "emiZeroEligible": true,
+      "description": "Co-engineered with Leica featuring a 1-inch main sensor, 200MP 4.3x APO telephoto lens, and 6,000mAh Xiaomi Surge battery. Reserve pre-order priority allocation.",
+      "variants": [
+        {
+          "label": "16GB / 512GB (Global)",
+          "price": 114999,
+          "regularPrice": 122999
+        },
+        {
+          "label": "16GB / 1TB (Photography Kit)",
+          "price": 134999,
+          "regularPrice": 145000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Silver Chrome Heritage",
+          "hex": "#B9BDC4"
+        },
+        {
+          "name": "Obsidian Black",
+          "hex": "#1F2024"
+        }
+      ],
+      "specs": {
+        "display": "6.73\" WQHD+ LTPO AMOLED, 3200 nits",
+        "chipset": "Qualcomm Snapdragon 8 Elite (3nm)",
+        "camera": "50MP 1-Inch Leica + 200MP 4.3x Periscope + 50MP UW",
+        "battery": "6,000 mAh · 90W Wired + 80W HyperCharge",
+        "connectivity": "5G, Wi-Fi 7, Dual SIM, USB-C 3.2",
+        "weight": "226g · Ceramic & Vegan Leather"
+      }
+    },
+    {
+      "id": "nothing-phone-3-pro",
+      "name": "Nothing Phone (3) Pro 5G",
+      "brand": "Nothing",
+      "category": "phones-tablets",
+      "subCategoryId": "android-flagship",
+      "subCategoryLabel": "Android Flagships",
+      "condition": "Brand New",
+      "illustrationType": "nothing",
+      "tagline": "Glyph Matrix Back · Clean Nothing OS · Periscope Telephoto",
+      "status": "In Stock",
+      "warrantySummary": "12 Months AliGadgets Service Warranty",
+      "isHotDeal": true,
+      "emiZeroEligible": false,
+      "description": "Signature transparent architecture upgraded with programmable Glyph light strips, Essential Space AI capture key, and 50MP periscope zoom.",
+      "variants": [
+        {
+          "label": "12GB / 256GB (Global)",
+          "price": 62999,
+          "regularPrice": 68999
+        },
+        {
+          "label": "12GB / 512GB (Global)",
+          "price": 71999,
+          "regularPrice": 77500
+        }
+      ],
+      "colors": [
+        {
+          "name": "Transparent Gray",
+          "hex": "#7D8187"
+        },
+        {
+          "name": "Matte Black",
+          "hex": "#232428"
+        },
+        {
+          "name": "Pure White",
+          "hex": "#EDEDEA"
+        }
+      ],
+      "specs": {
+        "display": "6.77\" Flexible AMOLED, 120Hz, 3000 nits",
+        "chipset": "Snapdragon 8s Gen 3 Flagship Core",
+        "camera": "50MP OIS Main + 50MP 3x Periscope + 8MP Ultra Wide",
+        "battery": "5,000 mAh · 50W Wired Fast Charge",
+        "connectivity": "5G, Wi-Fi 6, NFC, Dual SIM + eSIM",
+        "weight": "211g · Recycled Aluminum Frame"
+      }
+    },
+    {
+      "id": "galaxy-z-fold-6",
+      "name": "Samsung Galaxy Z Fold6",
+      "brand": "Samsung",
+      "category": "phones-tablets",
+      "subCategoryId": "foldables",
+      "subCategoryLabel": "Foldables",
+      "condition": "Brand New",
+      "tagline": "7.6\" Dual AMOLED · Armor Aluminum · FlexHinge",
+      "illustrationType": "foldable",
+      "status": "In Stock",
+      "warrantySummary": "12 Months AliGadgets Priority Care",
+      "emiZeroEligible": true,
+      "description": "Pocket-sized tablet productivity with ultra-slim symmetric FlexHinge, IP48 dust & water protection, and seamless multi-window multitasking.",
+      "variants": [
+        {
+          "label": "12GB / 256GB (Global)",
+          "price": 149999,
+          "regularPrice": 165000
+        },
+        {
+          "label": "12GB / 512GB (Global)",
+          "price": 164999,
+          "regularPrice": 180000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Silver Shadow",
+          "hex": "#A9ADB4"
+        },
+        {
+          "name": "Navy",
+          "hex": "#2B3A55"
+        },
+        {
+          "name": "Crafted Black",
+          "hex": "#1F2024"
+        }
+      ],
+      "specs": {
+        "display": "7.6\" Inner QXGA+ 120Hz + 6.3\" Cover AMOLED",
+        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
+        "camera": "50MP Main + 12MP Ultra Wide + 10MP 3x Telephoto",
+        "battery": "4,400 mAh · 25W Wired + Wireless Share",
+        "connectivity": "5G, Wi-Fi 6E, UWB, Dual SIM + eSIM",
+        "weight": "239g · 5.6mm unfolded"
+      }
+    },
+    {
+      "id": "iphone-16",
+      "name": "iPhone 16",
+      "brand": "Apple",
+      "category": "phones-tablets",
+      "subCategoryId": "iphone",
+      "subCategoryLabel": "Apple iPhone",
+      "condition": "Brand New",
+      "tagline": "A18 Chip · Action Button · 48MP Fusion Camera",
+      "image": "/assets/images/product_iphone_titanium_1797134168088.jpg",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Official Apple & AliGadgets Care",
+      "emiZeroEligible": true,
+      "description": "Aerospace-grade aluminum enclosure with color-infused glass back, A18 chip built for Apple Intelligence, and 2x optical-quality telephoto crop.",
+      "variants": [
+        {
+          "label": "128GB (Singapore ZP/A)",
+          "price": 96999,
+          "regularPrice": 104999
+        },
+        {
+          "label": "256GB (Singapore ZP/A)",
+          "price": 111999,
+          "regularPrice": 119999
+        }
+      ],
+      "colors": [
+        {
+          "name": "Ultramarine",
+          "hex": "#5468D4"
+        },
+        {
+          "name": "Teal",
+          "hex": "#639E9B"
+        },
+        {
+          "name": "Black",
+          "hex": "#27292D"
+        },
+        {
+          "name": "White",
+          "hex": "#F0F1F3"
+        }
+      ],
+      "specs": {
+        "display": "6.1\" Super Retina XDR OLED, 2000 nits peak",
+        "chipset": "Apple A18 (3nm, 5-core GPU)",
+        "camera": "48MP Fusion + 12MP Ultra Wide Macro",
+        "battery": "3,561 mAh · Up to 22 hrs video · 25W MagSafe",
+        "connectivity": "5G, Wi-Fi 7, USB-C, Dual SIM / eSIM",
+        "weight": "170g · Ceramic Shield"
+      }
+    },
+    {
+      "id": "pixel-9-pro-xl",
+      "name": "Google Pixel 9 Pro XL",
+      "brand": "Google",
+      "category": "phones-tablets",
+      "subCategoryId": "android-flagship",
+      "subCategoryLabel": "Android Flagships",
+      "condition": "Brand New",
+      "tagline": "Tensor G4 · 16GB RAM · Pro Triple Camera System",
+      "image": "/assets/images/product_pixel_flagship_1797227784878.jpg",
+      "illustrationType": "pixel",
+      "status": "In Stock",
+      "warrantySummary": "12 Months AliGadgets Service Warranty",
+      "emiZeroEligible": true,
+      "description": "Polished surgical-grade frame with silky matte glass back, 6.8-inch Super Actua LTPO display reaching 3,000 nits, and 7 years of Pixel feature drops.",
+      "variants": [
+        {
+          "label": "16GB / 128GB (US/Global)",
+          "price": 98999,
+          "regularPrice": 108999
+        },
+        {
+          "label": "16GB / 256GB (US/Global)",
+          "price": 107999,
+          "regularPrice": 117999
+        }
+      ],
+      "colors": [
+        {
+          "name": "Hazel",
+          "hex": "#787E78"
+        },
+        {
+          "name": "Obsidian",
+          "hex": "#242629"
+        },
+        {
+          "name": "Porcelain",
+          "hex": "#EBE7DF"
+        }
+      ],
+      "specs": {
+        "display": "6.8\" Super Actua LTPO OLED, 1-120Hz, 3000 nits",
+        "chipset": "Google Tensor G4 + Titan M2 Security",
+        "camera": "50MP Octa PD + 48MP Ultra Wide + 48MP 5x Telephoto",
+        "battery": "5,060 mAh · 37W Fast Charge · Wireless Share",
+        "connectivity": "5G, Wi-Fi 7, UWB, USB-C 3.2",
+        "weight": "221g · Gorilla Glass Victus 2"
+      }
+    },
+    {
+      "id": "oneplus-13",
+      "name": "OnePlus 13 5G",
+      "brand": "OnePlus",
+      "category": "phones-tablets",
+      "subCategoryId": "android-flagship",
+      "subCategoryLabel": "Android Flagships",
+      "condition": "Brand New",
+      "tagline": "6,000mAh Silicon-Carbon · 100W SuperVOOC · Hasselblad",
+      "image": "/assets/images/product_galaxy_ultra_1797134168091.jpg",
+      "illustrationType": "pixel",
+      "status": "In Stock",
+      "warrantySummary": "12 Months AliGadgets Service Warranty",
+      "isHotDeal": true,
+      "emiZeroEligible": true,
+      "description": "Flagship speed with IP69 water protection, 6,000mAh Silicon-Carbon battery charging in 36 minutes, and 5th-Gen Hasselblad triple 50MP cameras.",
+      "variants": [
+        {
+          "label": "12GB / 256GB (Global)",
+          "price": 82999,
+          "regularPrice": 91000
+        },
+        {
+          "label": "16GB / 512GB (Global)",
+          "price": 93999,
+          "regularPrice": 102000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Midnight Ocean",
+          "hex": "#273F5B"
+        },
+        {
+          "name": "Black Eclipse",
+          "hex": "#202226"
+        },
+        {
+          "name": "Arctic Dawn",
+          "hex": "#ECECE8"
+        }
+      ],
+      "specs": {
+        "display": "6.82\" 2K ProXDR LTPO AMOLED, 4500 nits",
+        "chipset": "Qualcomm Snapdragon 8 Elite (3nm)",
+        "camera": "50MP Sony LYT-808 + 50MP 3x + 50MP Ultra Wide",
+        "battery": "6,000 mAh · 100W Wired · 50W AirVOOC",
+        "connectivity": "5G, Wi-Fi 7, IR Blaster, USB-C 3.2",
+        "weight": "210g · IP68 + IP69"
+      }
+    },
+    {
+      "id": "renew-iphone-15-pro-max",
+      "name": "iPhone 15 Pro Max (ReNew Mint)",
+      "brand": "Apple",
+      "category": "phones-tablets",
+      "subCategoryId": "renew-phones",
+      "subCategoryLabel": "ReNew Pre-Owned",
+      "condition": "Certified Pre-Owned",
+      "batteryHealthNote": "95% Battery Health · 42-Point Lab Verified · Original Water Seal",
+      "image": "/assets/images/product_iphone_titanium_1797134168088.jpg",
+      "tagline": "Certified Pre-Owned · 95% Battery · Full Matching Box",
+      "status": "Limited Stock",
+      "warrantySummary": "6 Months AliGadgets ReNew Replacement Guarantee",
+      "isHotDeal": true,
+      "emiZeroEligible": true,
+      "description": "Handpicked AliGadgets ReNew unit inspected across 42 hardware checkpoints at our Bashundhara Care Lab. Unopened original display, clean Face ID, and 95% verified battery.",
+      "variants": [
+        {
+          "label": "256GB (LL/A · 95% Battery)",
+          "price": 104999,
+          "regularPrice": 118999
+        },
+        {
+          "label": "512GB (ZP/A · 94% Battery)",
+          "price": 119999,
+          "regularPrice": 135000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Natural Titanium",
+          "hex": "#9A968E"
+        },
+        {
+          "name": "Blue Titanium",
+          "hex": "#2E3B4E"
+        }
+      ],
+      "specs": {
+        "display": "6.7\" Super Retina XDR ProMotion 120Hz",
+        "chipset": "Apple A17 Pro (3nm Hardware Ray Tracing)",
+        "camera": "48MP Main + 12MP 5x Tetraprism Optical Zoom",
+        "battery": "95% Verified Original Battery Health",
+        "connectivity": "5G, Wi-Fi 6E, USB-C 3, MagSafe",
+        "weight": "221g · Grade A+ Mint Condition"
+      }
+    },
+    {
+      "id": "renew-macbook-pro-m3",
+      "name": "MacBook Pro 14\" M3 Pro (ReNew)",
+      "brand": "Apple",
+      "category": "mac-laptops",
+      "subCategoryId": "macbook-pro",
+      "subCategoryLabel": "MacBook Pro",
+      "condition": "Certified Pre-Owned",
+      "batteryHealthNote": "97% Battery Health · Only 18 Charge Cycles · Scratch-Free",
+      "image": "/assets/images/product_macbook_silver_1797134168171.jpg",
+      "tagline": "Certified Pre-Owned · 18 Cycles · M3 Pro 18GB/512GB",
+      "status": "Limited Stock",
+      "warrantySummary": "6 Months AliGadgets ReNew Hardware Warranty",
+      "emiZeroEligible": true,
+      "description": "Verified corporate lease return with near-new 18 battery charge cycles, zero dead pixels on its 120Hz Mini-LED XDR panel, and original Apple 70W USB-C adapter.",
+      "variants": [
+        {
+          "label": "18GB / 512GB SSD (18 Cycles)",
+          "price": 184999,
+          "regularPrice": 215000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Space Black",
+          "hex": "#1F2024"
+        }
+      ],
+      "specs": {
+        "display": "14.2\" Liquid Retina XDR Mini-LED, 120Hz",
+        "chipset": "Apple M3 Pro (11-Core CPU, 14-Core GPU)",
+        "camera": "1080p FaceTime HD + Studio Mics",
+        "battery": "97% Original Health (18 Charge Cycles)",
+        "connectivity": "3x Thunderbolt 4, HDMI, SDXC, MagSafe 3",
+        "weight": "1.61 kg · Grade A+ Mint"
+      }
+    },
+    {
+      "id": "ipad-pro-m4-11",
+      "name": "iPad Pro 11\" M4",
+      "brand": "Apple",
+      "category": "tablets-ipads",
+      "subCategoryId": "ipad-tablets",
+      "subCategoryLabel": "Apple iPad Pro & Air",
+      "condition": "Brand New",
+      "tagline": "Tandem OLED Ultra Retina XDR · 5.3mm Ultra-Thin",
+      "image": "/assets/images/product_ipad_pro_oled_1797227785456.jpg",
+      "illustrationType": "ipad",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Official Apple Warranty",
+      "emiZeroEligible": true,
+      "description": "Breakthrough Tandem OLED display delivering 1,600 nits peak HDR brightness in an impossibly thin 5.3mm aluminum frame powered by Apple M4.",
+      "variants": [
+        {
+          "label": "256GB Wi-Fi",
+          "price": 118999,
+          "regularPrice": 126999
+        },
+        {
+          "label": "512GB Wi-Fi",
+          "price": 142999,
+          "regularPrice": 151000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Space Black",
+          "hex": "#232428"
+        },
+        {
+          "name": "Silver",
+          "hex": "#D7D9DF"
+        }
+      ],
+      "specs": {
+        "display": "11\" Tandem OLED Ultra Retina XDR, 120Hz",
+        "chipset": "Apple M4 (9-Core CPU, 10-Core GPU)",
+        "camera": "12MP Wide + Landscape 12MP Ultra Wide Front",
+        "battery": "31.29Wh · Up to 10 hrs Wi-Fi web/video",
+        "connectivity": "Thunderbolt / USB 4, Wi-Fi 6E, Apple Pencil Pro",
+        "weight": "444g · 5.3mm thin"
+      }
+    },
+    {
+      "id": "galaxy-tab-s10-ultra",
+      "name": "Samsung Galaxy Tab S10 Ultra",
+      "brand": "Samsung",
+      "category": "tablets-ipads",
+      "subCategoryId": "android-tablets",
+      "subCategoryLabel": "Galaxy Tab & Android",
+      "condition": "Brand New",
+      "image": "/assets/images/product_ipad_pro_oled_1797227785456.jpg",
+      "illustrationType": "ipad",
+      "tagline": "14.6\" Dynamic AMOLED 2X · S Pen Included · IP68 Armor",
+      "status": "In Stock",
+      "warrantySummary": "1 Year AliGadgets Priority Service Warranty",
+      "emiZeroEligible": true,
+      "description": "Massive 14.6-inch anti-reflective AMOLED studio tablet powered by Dimensity 9300+, bundling a low-latency magnetic S Pen right inside the box.",
+      "variants": [
+        {
+          "label": "12GB / 256GB Wi-Fi + S Pen",
+          "price": 114999,
+          "regularPrice": 124999
+        },
+        {
+          "label": "12GB / 512GB 5G + S Pen",
+          "price": 136999,
+          "regularPrice": 146000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Moonstone Gray",
+          "hex": "#7A7D85"
+        },
+        {
+          "name": "Platinum Silver",
+          "hex": "#D1D4DB"
+        }
+      ],
+      "specs": {
+        "display": "14.6\" Dynamic AMOLED 2X, 120Hz Anti-Reflective",
+        "chipset": "MediaTek Dimensity 9300+ (4nm Flagship)",
+        "camera": "13MP + 8MP Rear · Dual 12MP Ultrawide Front",
+        "battery": "11,200 mAh · 45W Super Fast Charging",
+        "connectivity": "Wi-Fi 7, USB-C 3.2, DeX Desktop Mode",
+        "weight": "718g · 5.4mm IP68 Aluminum"
+      }
+    },
+    {
+      "id": "lg-ultragear-32-oled",
+      "name": "LG UltraGear 32\" 4K Dual-Mode OLED",
+      "brand": "LG",
+      "category": "pc-monitors",
+      "subCategoryId": "monitors",
+      "subCategoryLabel": "4K & Gaming Monitors",
+      "condition": "Brand New",
+      "illustrationType": "monitor",
+      "tagline": "32\" 4K 240Hz / FHD 480Hz · 0.03ms OLED · USB-C",
+      "status": "In Stock",
+      "warrantySummary": "3 Years Official LG Panel Warranty",
+      "emiZeroEligible": true,
+      "description": "Reference dual-mode WOLED studio & esports monitor switching instantly between razor-sharp 4K 240Hz creation and ultra-fast 480Hz competitive refresh.",
+      "variants": [
+        {
+          "label": "32GS95UE (4K 240Hz / 480Hz OLED)",
+          "price": 158999,
+          "regularPrice": 172000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Matte Graphite",
+          "hex": "#23262C"
+        }
+      ],
+      "specs": {
+        "display": "31.5\" 4K WOLED Anti-Glare, 98.5% DCI-P3",
+        "chipset": "VESA DisplayHDR True Black 400 · 0.03ms GtG",
+        "camera": "Pixel Sound Integrated Speakers",
+        "battery": "External Low-Profile Power Brick",
+        "connectivity": "2x HDMI 2.1, DisplayPort 1.4, USB Hub",
+        "weight": "9.0 kg · Height/Pivot Ergonomic Stand"
+      }
+    },
+    {
+      "id": "samsung-t9-ssd-2tb",
+      "name": "Samsung T9 Portable SSD 2TB",
+      "brand": "Samsung",
+      "category": "pc-monitors",
+      "subCategoryId": "storage-ssd",
+      "subCategoryLabel": "Portable & NVMe SSD",
+      "condition": "Brand New",
+      "illustrationType": "ssd",
+      "tagline": "2,000MB/s USB 3.2 Gen 2x2 · ProRes 4K120 Ready",
+      "status": "In Stock",
+      "warrantySummary": "5 Years Official International Warranty",
+      "isHotDeal": true,
+      "emiZeroEligible": false,
+      "description": "Rugged carbon-textured portable SSD built for direct external ProRes 4K 120fps recording from iPhone 16 Pro / Pro Max and MacBook studio timelines.",
+      "variants": [
+        {
+          "label": "1TB USB-C (2,000MB/s)",
+          "price": 16499,
+          "regularPrice": 18500
+        },
+        {
+          "label": "2TB USB-C (2,000MB/s)",
+          "price": 27999,
+          "regularPrice": 31500
+        }
+      ],
+      "colors": [
+        {
+          "name": "Carbon Grip Black",
+          "hex": "#222429"
+        }
+      ],
+      "specs": {
+        "display": "Dynamic Thermal Guard · Up to 3m Drop Proof",
+        "chipset": "NVMe Protocol · USB 3.2 Gen 2x2 (20Gbps)",
+        "camera": "iPhone ProRes Direct Recording Certified",
+        "battery": "Bus-Powered via USB-C (Zero External Power)",
+        "connectivity": "USB-C to C + USB-C to A Cables Included",
+        "weight": "122g · Pocket Carbon Finish"
+      }
+    },
+    {
+      "id": "watch-ultra-2-airpods-pro",
+      "name": "Apple Watch Ultra 2",
+      "brand": "Apple",
+      "category": "wearables",
+      "subCategoryId": "apple-watch",
+      "subCategoryLabel": "Apple Watch",
+      "condition": "Brand New",
+      "tagline": "49mm Titanium · Dual-Frequency GPS · 36hr Battery",
+      "image": "/assets/images/product_audio_watch_1797134168890.jpg",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Official Apple Warranty",
+      "featured": true,
+      "emiZeroEligible": true,
+      "description": "Rugged 49mm aerospace titanium case with 3,000-nit Sapphire crystal display, precision dual-frequency GPS, and 100m water resistance.",
+      "variants": [
+        {
+          "label": "49mm Titanium (Alpine Loop)",
+          "price": 86999,
+          "regularPrice": 92999
+        },
+        {
+          "label": "49mm Black Titanium (Milanese)",
+          "price": 96999,
+          "regularPrice": 103999
+        }
+      ],
+      "colors": [
+        {
+          "name": "Natural Titanium",
+          "hex": "#A4A096"
+        },
+        {
+          "name": "Black Titanium",
+          "hex": "#252629"
+        }
+      ],
+      "specs": {
+        "display": "49mm Always-On Retina LTPO OLED, 3000 nits",
+        "chipset": "Apple S9 SiP with 4-core Neural Engine",
+        "camera": "Wrist Temperature, ECG, Blood Oxygen, Depth Gauge",
+        "battery": "Up to 36 hrs normal · 72 hrs Low Power Mode",
+        "connectivity": "LTE + UMTS, Dual-Frequency L1+L5 GPS, UWB 2",
+        "weight": "61.4g · EN13319 Certified"
+      }
+    },
+    {
+      "id": "galaxy-watch-ultra",
+      "name": "Samsung Galaxy Watch Ultra",
+      "brand": "Samsung",
+      "category": "wearables",
+      "subCategoryId": "galaxy-watch",
+      "subCategoryLabel": "Galaxy Watch",
+      "condition": "Brand New",
+      "tagline": "47mm Titanium Cushion · 10ATM · Dual-Freq GPS",
+      "illustrationType": "watch",
+      "status": "In Stock",
+      "warrantySummary": "1 Year AliGadgets Service Warranty",
+      "emiZeroEligible": false,
+      "description": "Cushion-design Grade 4 titanium body built for extreme endurance, Quick Button shortcut, and up to 100 hours battery in power-saving mode.",
+      "variants": [
+        {
+          "label": "47mm Titanium LTE",
+          "price": 54999,
+          "regularPrice": 62500
+        }
+      ],
+      "colors": [
+        {
+          "name": "Titanium Gray + Orange",
+          "hex": "#7A7B7F"
+        },
+        {
+          "name": "Titanium White",
+          "hex": "#EAEAE6"
+        }
+      ],
+      "specs": {
+        "display": "1.5\" Sapphire Crystal Super AMOLED, 3000 nits",
+        "chipset": "Exynos W1000 (3nm Penta-Core)",
+        "camera": "BioActive Sensor · ECG · BIA Body Composition",
+        "battery": "590 mAh · Up to 80 hrs normal · 100 hrs Eco",
+        "connectivity": "LTE, Dual-Freq GPS, Bluetooth 5.3, NFC",
+        "weight": "60.5g · MIL-STD-810H + 10ATM"
+      }
+    },
+    {
+      "id": "airpods-pro-2-usbc",
+      "name": "AirPods Pro (2nd Gen USB-C)",
+      "brand": "Apple",
+      "category": "audio-sound",
+      "subCategoryId": "earbuds",
+      "subCategoryLabel": "True Wireless Earbuds",
+      "condition": "Brand New",
+      "tagline": "H2 Chip · Adaptive Audio · MagSafe USB-C Case",
+      "image": "/assets/images/product_audio_watch_1797134168890.jpg",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Official Apple Warranty",
+      "isHotDeal": true,
+      "emiZeroEligible": false,
+      "description": "Up to 2x more Active Noise Cancellation with Conversation Awareness, Precision Finding via U1 chip, and dust/sweat/water resistance (IP54).",
+      "variants": [
+        {
+          "label": "Global LL/A (Official Warranty)",
+          "price": 24999,
+          "regularPrice": 28500
+        },
+        {
+          "label": "Store Warranty Edition",
+          "price": 21499,
+          "regularPrice": 24999
+        }
+      ],
+      "colors": [
+        {
+          "name": "Matte White",
+          "hex": "#F3F4F6"
+        }
+      ],
+      "specs": {
+        "display": "MagSafe Case with Speaker & Lanyard Loop",
+        "chipset": "Apple H2 Headphone Chip + U1 in Case",
+        "camera": "Adaptive Transparency & Conversation Awareness",
+        "battery": "6 hrs ANC listening · 30 hrs total with case",
+        "connectivity": "Bluetooth 5.3, USB-C, Apple Watch Puck & Qi",
+        "weight": "5.3g per earbud · IP54 rated"
+      }
+    },
+    {
+      "id": "sony-wh1000xm5",
+      "name": "Sony WH-1000XM5 ANC",
+      "brand": "Sony",
+      "category": "audio-sound",
+      "subCategoryId": "headphones",
+      "subCategoryLabel": "Over-Ear ANC",
+      "condition": "Brand New",
+      "tagline": "8-Mic Noise Cancelling · 30hr Battery · LDAC Hi-Res",
+      "image": "/assets/images/product_sony_anc_headphones_1797227785479.jpg",
+      "illustrationType": "headphones",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Brand Service Warranty",
+      "emiZeroEligible": false,
+      "description": "Dual-processor active noise cancellation driven by 8 precision microphones, featherlight soft-fit leather headband, and multipoint Bluetooth pairing.",
+      "variants": [
+        {
+          "label": "Standard Global Retail Box",
+          "price": 33499,
+          "regularPrice": 38999
+        }
+      ],
+      "colors": [
+        {
+          "name": "Midnight Black",
+          "hex": "#1E2024"
+        },
+        {
+          "name": "Platinum Silver",
+          "hex": "#D8D4CC"
+        },
+        {
+          "name": "Smoky Pink",
+          "hex": "#CBB7B2"
+        }
+      ],
+      "specs": {
+        "display": "Touch Sensor Earcup Controls + Speak-to-Chat",
+        "chipset": "Integrated Processor V1 + HD QN1 ANC",
+        "camera": "8 Microphones · Precise Voice Pickup",
+        "battery": "30 hrs with ANC · 3 min charge = 3 hrs playback",
+        "connectivity": "Bluetooth 5.2, LDAC, Multipoint, 3.5mm Jack",
+        "weight": "250g · Collapsible Carry Case"
+      }
+    },
+    {
+      "id": "marshall-acton-3",
+      "name": "Marshall Acton III Bluetooth",
+      "brand": "Marshall",
+      "category": "audio-sound",
+      "subCategoryId": "speakers",
+      "subCategoryLabel": "Wireless Speakers",
+      "condition": "Brand New",
+      "tagline": "Brass Control Knobs · Wide Soundstage · 60W Class-D",
+      "image": "/assets/images/product_marshall_speaker_1797227786966.jpg",
+      "illustrationType": "marshall",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Official Marshall Warranty",
+      "emiZeroEligible": false,
+      "description": "Iconic textured vinyl & brass-control tabletop speaker engineered with outward-angled tweeters and Dynamic Loudness for balanced room-filling sound.",
+      "variants": [
+        {
+          "label": "Global Edition (220V-240V)",
+          "price": 31999,
+          "regularPrice": 35999
+        }
+      ],
+      "colors": [
+        {
+          "name": "Heritage Black",
+          "hex": "#1C1D20"
+        },
+        {
+          "name": "Warm Cream",
+          "hex": "#E5DEC9"
+        },
+        {
+          "name": "Burgundy",
+          "hex": "#5A2229"
+        }
+      ],
+      "specs": {
+        "display": "Tactile Brass Bass, Treble & Volume Knobs",
+        "chipset": "30W Woofer + Dual 15W Tweeter Class-D Amps",
+        "camera": "Dynamic Loudness + Placement Compensation",
+        "battery": "AC Mains Powered (Studio Tabletop)",
+        "connectivity": "Bluetooth 5.2 + 3.5mm Aux Input",
+        "weight": "2.85 kg · PVC-free 70% Recycled Build"
+      }
+    },
+    {
+      "id": "jbl-charge-5",
+      "name": "JBL Charge 5 Portable",
+      "brand": "JBL",
+      "category": "audio-sound",
+      "subCategoryId": "speakers",
+      "subCategoryLabel": "Wireless Speakers",
+      "condition": "Brand New",
+      "tagline": "40W Pro Sound · IP67 Waterproof · Built-in Powerbank",
+      "illustrationType": "speaker",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Official Brand Warranty",
+      "emiZeroEligible": false,
+      "description": "Racetrack-shaped woofer, separate tweeter, and dual pumping JBL bass radiators deliver bold outdoor clarity for 20 hours with IP67 sealing.",
+      "variants": [
+        {
+          "label": "Global Edition",
+          "price": 15899,
+          "regularPrice": 18500
+        }
+      ],
+      "colors": [
+        {
+          "name": "Black",
+          "hex": "#202124"
+        },
+        {
+          "name": "Squad Camo",
+          "hex": "#4B5644"
+        },
+        {
+          "name": "Cobalt Blue",
+          "hex": "#254C8B"
+        }
+      ],
+      "specs": {
+        "display": "LED Battery Strip + PartyBoost Sync",
+        "chipset": "40W RMS Bi-Amped Acoustic Driver",
+        "camera": "Dual Passive Bass Radiators",
+        "battery": "7,500mAh · 20 hrs playtime + USB-A Out",
+        "connectivity": "Bluetooth 5.1, USB-C Charging",
+        "weight": "960g · IP67 Waterproof & Dustproof"
+      }
+    },
+    {
+      "id": "anker-prime-27650",
+      "name": "Anker Prime 27,650mAh 250W",
+      "brand": "Anker",
+      "category": "power-charging",
+      "subCategoryId": "power-banks",
+      "subCategoryLabel": "Power Banks",
+      "condition": "Brand New",
+      "tagline": "250W GaN Fast Charge · Smart OLED Display · Airline Safe",
+      "illustrationType": "powerbank",
+      "status": "Limited Stock",
+      "warrantySummary": "18 Months Official Anker BD Warranty",
+      "isHotDeal": true,
+      "emiZeroEligible": false,
+      "description": "Airline-approved 99.54Wh capacity capable of charging a 16-inch MacBook Pro to 50% in 28 minutes via dual 140W USB-C PD 3.1 ports.",
+      "variants": [
+        {
+          "label": "27,650mAh 250W (Power Bank)",
+          "price": 14999,
+          "regularPrice": 17500
+        },
+        {
+          "label": "With 100W Charging Base",
+          "price": 19999,
+          "regularPrice": 22999
+        }
+      ],
+      "colors": [
+        {
+          "name": "Space Gray",
+          "hex": "#383A40"
+        }
+      ],
+      "specs": {
+        "display": "Smart Digital Wattage & Battery Health OLED",
+        "chipset": "ActiveShield 2.0 Thermal Guard",
+        "camera": "2x USB-C PD 3.1 (140W Max) + 1x USB-A (65W)",
+        "battery": "27,650mAh / 99.54Wh · 170W Dual-Port Recharge",
+        "connectivity": "Anker App Bluetooth Power Control",
+        "weight": "667g · Airline Carry-On Compliant"
+      }
+    },
+    {
+      "id": "anker-ganprime-100w",
+      "name": "Anker Prime 100W GaN II Wall Charger",
+      "brand": "Anker",
+      "category": "power-charging",
+      "subCategoryId": "gan-chargers",
+      "subCategoryLabel": "GaN Fast Chargers",
+      "condition": "Brand New",
+      "tagline": "3-Port Compact GaN · Foldable Prongs · MacBook + iPhone",
+      "illustrationType": "charger",
+      "status": "In Stock",
+      "warrantySummary": "18 Months Official Anker Warranty",
+      "emiZeroEligible": false,
+      "description": "Power a MacBook Pro, iPad, and iPhone simultaneously from a palm-sized GaNPrime adapter with ActiveShield 2.0 continuous temperature monitoring.",
+      "variants": [
+        {
+          "label": "100W 3-Port (2x USB-C + 1x USB-A)",
+          "price": 6899,
+          "regularPrice": 7999
+        }
+      ],
+      "colors": [
+        {
+          "name": "Matte Silver",
+          "hex": "#C7CAD1"
+        },
+        {
+          "name": "Obsidian Gray",
+          "hex": "#32353B"
+        }
+      ],
+      "specs": {
+        "display": "PowerIQ 4.0 Dynamic Load Distribution",
+        "chipset": "GaNPrime High-Efficiency Architecture",
+        "camera": "3 Million Daily Thermal Checks",
+        "battery": "100W Max Output · PPS / PD 3.0 Supported",
+        "connectivity": "2x USB-C (100W Max) + 1x USB-A (22.5W)",
+        "weight": "178g · Foldable Travel Plug"
+      }
+    },
+    {
+      "id": "dji-mini-4-pro",
+      "name": "DJI Mini 4 Pro Fly More Combo",
+      "brand": "DJI",
+      "category": "creator-gear",
+      "subCategoryId": "drones",
+      "subCategoryLabel": "Camera Drones",
+      "condition": "Brand New",
+      "tagline": "Under 249g · 4K/60fps HDR · Omnidirectional Obstacle Sensing",
+      "image": "/assets/images/product_dji_camera_drone_1797227787201.jpg",
+      "illustrationType": "drone",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Official DJI Warranty",
+      "emiZeroEligible": true,
+      "description": "True vertical 4K/60fps HDR aerial shooting with 20km O4 FHD video transmission, RC 2 screen controller, and 3 Intelligent Flight Batteries.",
+      "variants": [
+        {
+          "label": "Fly More Combo (DJI RC 2 Screen)",
+          "price": 116999,
+          "regularPrice": 125000
+        },
+        {
+          "label": "Standard Kit (RC-N2)",
+          "price": 89999,
+          "regularPrice": 96000
+        }
+      ],
+      "colors": [
+        {
+          "name": "Matte Slate Gray",
+          "hex": "#B9BDC4"
+        }
+      ],
+      "specs": {
+        "display": "DJI RC 2 5.5\" 700-nit Built-in Screen",
+        "chipset": "1/1.3\" CMOS f/1.7 Dual Native ISO Fusion",
+        "camera": "4K/60fps HDR + 4K/100fps Slow-Mo · 48MP RAW",
+        "battery": "34 mins flight per battery (3x included)",
+        "connectivity": "O4 20km Video Link · Wi-Fi QuickTransfer",
+        "weight": "249g · Foldable Travel Bag Included"
+      }
+    },
+    {
+      "id": "dji-osmo-pocket-3",
+      "name": "DJI Osmo Pocket 3 Creator Combo",
+      "brand": "DJI",
+      "category": "creator-gear",
+      "subCategoryId": "gimbals-mics",
+      "subCategoryLabel": "Pocket Cams & Gimbals",
+      "condition": "Brand New",
+      "illustrationType": "camera",
+      "tagline": "1-Inch CMOS · 3-Axis Gimbal · DJI Mic 2 Transmitter",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Official DJI Warranty",
+      "emiZeroEligible": false,
+      "description": "Pocket-sized 1-inch sensor gimbal camera with a rotating 2-inch OLED touchscreen, ActiveTrack 6.0, and bundled wireless DJI Mic 2 transmitter.",
+      "variants": [
+        {
+          "label": "Creator Combo (with DJI Mic 2)",
+          "price": 66999,
+          "regularPrice": 72500
+        },
+        {
+          "label": "Standard Camera Kit",
+          "price": 52999,
+          "regularPrice": 57500
+        }
+      ],
+      "colors": [
+        {
+          "name": "Anodized Matte Black",
+          "hex": "#1E2025"
+        }
+      ],
+      "specs": {
+        "display": "2.0\" Rotating OLED Touchscreen (700 nits)",
+        "chipset": "1-Inch CMOS Sensor · 10-bit D-Log M",
+        "camera": "4K/120fps Slow-Mo · 3-Axis Mechanical Gimbal",
+        "battery": "1,300mAh · 80% Fast Charge in 16 mins",
+        "connectivity": "Wi-Fi, Bluetooth, Direct DJI Mic 2 Link",
+        "weight": "179g · Ultra-Portable Pocket Body"
+      }
+    },
+    {
+      "id": "tplink-deco-wifi7",
+      "name": "TP-Link Deco BE65 Wi-Fi 7 Mesh",
+      "brand": "TP-Link",
+      "category": "network-smart",
+      "subCategoryId": "wifi-routers",
+      "subCategoryLabel": "Wi-Fi 7 Mesh & Routers",
+      "condition": "Brand New",
+      "illustrationType": "router",
+      "tagline": "BE11000 Tri-Band Wi-Fi 7 · Quad 2.5G Ports · 6 GHz Ready",
+      "status": "In Stock",
+      "warrantySummary": "2 Years Official TP-Link Bangladesh Warranty",
+      "emiZeroEligible": false,
+      "description": "Next-generation Wi-Fi 7 Multi-Link Operation (MLO) mesh system delivering ultra-low latency fiber throughput up to 11 Gbps across large Dhaka apartments.",
+      "variants": [
+        {
+          "label": "2-Pack (Up to 5,200 sq ft)",
+          "price": 42999,
+          "regularPrice": 48000
+        },
+        {
+          "label": "Single Unit Router",
+          "price": 22999,
+          "regularPrice": 25500
+        }
+      ],
+      "colors": [
+        {
+          "name": "Ceramic White",
+          "hex": "#F1F2F4"
+        }
+      ],
+      "specs": {
+        "display": "320MHz Ultra-Wide 6GHz Channels + MLO",
+        "chipset": "Qualcomm Quad-Core Networking SoC",
+        "camera": "HomeShield Real-Time IoT Protection",
+        "battery": "AC Powered · Low-Heat Passive Chassis",
+        "connectivity": "4x 2.5Gbps WAN/LAN Ports + USB 3.0",
+        "weight": "790g per node · App Managed"
+      }
+    },
+    {
+      "id": "magsafe-aramid-kit",
+      "name": "Baseus & Aramid MagSafe Design Kit",
+      "brand": "Baseus",
+      "category": "cases-style",
+      "subCategoryId": "magsafe-cases",
+      "subCategoryLabel": "MagSafe Cases",
+      "condition": "Brand New",
+      "tagline": "600D Aerospace Aramid Case + 15W Qi2 Magnetic Stand",
+      "illustrationType": "case",
+      "status": "In Stock",
+      "warrantySummary": "6 Months Official Replacement Warranty",
+      "emiZeroEligible": false,
+      "description": "Ultra-thin 0.9mm woven aramid-fiber protective shell paired with an aluminum N52 MagSafe ring and matching anodized desk stand for iPhone 16 Pro series.",
+      "variants": [
+        {
+          "label": "iPhone 16 Pro Max Bundle",
+          "price": 4499,
+          "regularPrice": 5400
+        },
+        {
+          "label": "iPhone 16 Pro Bundle",
+          "price": 4299,
+          "regularPrice": 5100
+        }
+      ],
+      "colors": [
+        {
+          "name": "Carbon Weave",
+          "hex": "#23252A"
+        },
+        {
+          "name": "Sunset Orange Accent",
+          "hex": "#C84B0F"
+        }
+      ],
+      "specs": {
+        "display": "Raised Aluminum Camera Bezel Guard",
+        "chipset": "N52SH High-Flux MagSafe Magnet Array",
+        "camera": "Precision Cutout + Capacitive Capture Button",
+        "battery": "15W Qi2 Certified Magnetic Pass-Through",
+        "connectivity": "Zero Signal Attenuation",
+        "weight": "19g · 0.9mm Ultra-Slim Profile"
+      }
+    },
+    {
+      "id": "macbook-air-m4-15",
+      "name": "MacBook Air 15\" M4",
+      "brand": "Apple",
+      "category": "mac-laptops",
+      "subCategoryId": "macbook-air",
+      "subCategoryLabel": "MacBook Air",
+      "condition": "Brand New",
+      "image": "/assets/images/product_macbook_silver_1797134168171.jpg",
+      "illustrationType": "laptop",
+      "tagline": "15.3\" Liquid Retina · Apple M4 · Six-Speaker Spatial Audio",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Official Apple & AliGadgets Care",
+      "featured": true,
+      "emiZeroEligible": true,
+      "description": "Expansive 15.3-inch fanless aluminum workspace powered by the Apple M4 10-core chip with 16GB base unified memory and up to 18 hours battery endurance.",
+      "variants": [
+        {
+          "label": "16GB / 256GB (Sky Blue / Silver)",
+          "price": 162999,
+          "regularPrice": 174999
+        },
+        {
+          "label": "24GB / 512GB (Midnight / Starlight)",
+          "price": 199999,
+          "regularPrice": 214999
+        }
+      ],
+      "colors": [
+        {
+          "name": "Sky Blue",
+          "hex": "#B8C9D9"
+        },
+        {
+          "name": "Silver",
+          "hex": "#D8DADF"
+        },
+        {
+          "name": "Midnight",
+          "hex": "#232934"
+        }
+      ],
+      "specs": {
+        "display": "15.3\" Liquid Retina IPS, 500 nits, P3 Wide Color",
+        "chipset": "Apple M4 (10-Core CPU, 10-Core GPU)",
+        "camera": "12MP Center Stage Camera with Desk View",
+        "battery": "Up to 18 hrs · MagSafe 3 Fast Charge",
+        "connectivity": "2x Thunderbolt 4, Wi-Fi 6E, Dual 6K External Display",
+        "weight": "1.51 kg · 11.5mm Ultra-Thin Unibody"
+      }
+    },
+    {
+      "id": "ipad-air-m3-11",
+      "name": "iPad Air 11\" M3",
+      "brand": "Apple",
+      "category": "tablets-ipads",
+      "subCategoryId": "ipad-tablets",
+      "subCategoryLabel": "Apple iPad Pro & Air",
+      "condition": "Brand New",
+      "image": "/assets/images/product_ipad_pro_oled_1797227785456.jpg",
+      "illustrationType": "ipad",
+      "tagline": "Apple M3 Performance · Apple Pencil Pro · All-Day Canvas",
+      "status": "In Stock",
+      "warrantySummary": "1 Year Official Apple Warranty",
+      "isHotDeal": true,
+      "emiZeroEligible": true,
+      "description": "Versatile creative and university tablet upgraded with the M3 chip, landscape stereo speakers, and full compatibility with Apple Pencil Pro and Magic Keyboard.",
+      "variants": [
+        {
+          "label": "128GB Wi-Fi (Global ZP/A)",
+          "price": 76999,
+          "regularPrice": 84999
+        },
+        {
+          "label": "256GB Wi-Fi (Global ZP/A)",
+          "price": 89999,
+          "regularPrice": 97999
+        }
+      ],
+      "colors": [
+        {
+          "name": "Space Gray",
+          "hex": "#4B4E54"
+        },
+        {
+          "name": "Starlight",
+          "hex": "#E3DCCD"
+        },
+        {
+          "name": "Blue",
+          "hex": "#9FB8CC"
+        }
+      ],
+      "specs": {
+        "display": "11\" Liquid Retina True Tone, P3 Anti-Reflective",
+        "chipset": "Apple M3 (8-Core CPU, 9-Core GPU)",
+        "camera": "12MP Wide Rear + 12MP Landscape Center Stage Front",
+        "battery": "28.93Wh · Up to 10 hrs Wi-Fi web/video",
+        "connectivity": "Wi-Fi 6E, USB-C 10Gb/s, Touch ID Top Button",
+        "weight": "460g · Recycled Aluminum"
+      }
+    },
+    {
+      "id": "pixel-9-pro",
+      "name": "Google Pixel 9 Pro",
+      "brand": "Google",
+      "category": "phones-tablets",
+      "subCategoryId": "android-flagship",
+      "subCategoryLabel": "Android Flagships",
+      "condition": "Brand New",
+      "image": "/assets/images/product_pixel_flagship_1797227784878.jpg",
+      "illustrationType": "pixel",
+      "tagline": "6.3\" Compact Pro · 5x Telephoto · 16GB RAM Tensor G4",
+      "status": "In Stock",
+      "warrantySummary": "12 Months AliGadgets Service Warranty",
+      "isHotDeal": true,
+      "emiZeroEligible": true,
+      "description": "One-handed flagship ergonomics packing the exact triple pro camera array and 16GB RAM from the Pixel 9 Pro XL inside a pocket-friendly 6.3-inch Super Actua chassis.",
+      "variants": [
+        {
+          "label": "16GB / 128GB (US/Global)",
+          "price": 89999,
+          "regularPrice": 98999
+        },
+        {
+          "label": "16GB / 256GB (US/Global)",
+          "price": 99499,
+          "regularPrice": 108999
+        }
+      ],
+      "colors": [
+        {
+          "name": "Hazel",
+          "hex": "#787E78"
+        },
+        {
+          "name": "Obsidian",
+          "hex": "#242629"
+        },
+        {
+          "name": "Porcelain",
+          "hex": "#EBE7DF"
+        }
+      ],
+      "specs": {
+        "display": "6.3\" Super Actua LTPO OLED, 1-120Hz, 3000 nits",
+        "chipset": "Google Tensor G4 + Titan M2 Security",
+        "camera": "50MP Main + 48MP Macro UW + 48MP 5x Optical Telephoto",
+        "battery": "4,700 mAh · Fast Charge + Wireless Share",
+        "connectivity": "5G, Wi-Fi 7, UWB, USB-C 3.2",
+        "weight": "199g · Satin Matte Aluminum"
+      }
+    }
+  ]
+}
