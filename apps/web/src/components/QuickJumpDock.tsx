@@ -323,7 +323,7 @@ export const QuickJumpDock: React.FC<QuickJumpDockProps> = ({
           className={`group w-11 h-11 inline-flex items-center justify-center rounded-xl shadow-lg border transition-colors cursor-pointer ${
             open
               ? 'bg-[#F26522] border-[#F26522] text-white'
-              : 'bg-[#111318] dark:bg-[#1F242E] border-white/10 dark:border-[#343B4B] text-[#FB7D42] hover:bg-[#F26522] hover:border-[#F26522] hover:text-white'
+              : 'bg-white dark:bg-[#1F242E] border-[#E5E7EB] dark:border-[#343B4B] text-[#C84B0F] dark:text-[#FB7D42] hover:bg-[#F26522] hover:border-[#F26522] hover:text-white'
           }`}
         >
           {open ? (
